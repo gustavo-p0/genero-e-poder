@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102933">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Mesa do apresentador · Gênero e poder</title>
+</head>
+<body class="apresentador">
+  <main id="apresentador">
+    <section id="cobertura" class="cobertura" aria-labelledby="cobertura-titulo">
+      <p class="cobertura-selo">Janela privada do apresentador</p>
+      <h1 id="cobertura-titulo">Notas protegidas</h1>
+      <p class="cobertura-texto">Esta janela é independente da projeção. As notas privadas só aparecem depois de confirmar um monitor privado (área estendida). A projeção nunca recebe estas notas.</p>
+      <p id="monitor-status" class="cobertura-monitor"></p>
+      <p id="protecao-motivo" class="cobertura-motivo" role="alert"></p>
+      <div class="cobertura-acoes">
+        <button id="revelar" type="button" class="mesa-btn mesa-btn-primario">Confirmar monitor privado e revelar</button>
+        <button id="reavaliar" type="button" class="mesa-btn">Reavaliar monitores</button>
+        <a class="cobertura-link" href="privado/roteiro-impressao.html" target="_blank" rel="noopener">Abrir roteiro impresso</a>
+      </div>
+      <p class="cobertura-dica">Sem segundo monitor ou em espelhamento, use o roteiro impresso em papel. Recarregar, perder a projeção ou mudar o monitor recobre as notas automaticamente.</p>
+      <p id="sincronia-status" class="cobertura-sync">Aguardando contato com a projeção…</p>
+    </section>
+    <section id="mesa" class="mesa-painel" aria-label="Mesa do apresentador" hidden></section>
+  </main>
+  <noscript><p style="padding:2rem;color:#faf5de">Ative o JavaScript para usar a mesa do apresentador. O roteiro impresso está em privado/roteiro-impressao.html.</p></noscript>
+  <script type="module" src="/src/apresentador/main.ts"></script>
+</body>
+</html>

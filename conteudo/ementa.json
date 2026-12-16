@@ -1,0 +1,70 @@
+{
+  "tela": {
+    "id": 153,
+    "speaker": 1,
+    "chapter": "A invenção do natural",
+    "title": "Ementa",
+    "sub": "Como a diferença se transforma em desigualdade?",
+    "scene": "Percurso narrativo",
+    "motif": "ementa",
+    "concept": "Percurso da apresentação",
+    "sources": [
+      "grupo"
+    ],
+    "seats": 0
+  },
+  "fala": {
+    "id": 153,
+    "original": "Apresente os cinco capítulos como etapas de uma mesma investigação: aprender, hierarquizar, conquistar, investigar e transformar.",
+    "notes": "Mostre como a aprendizagem dos papéis sociais se converte em hierarquia, como a desigualdade é contestada e como os direitos se relacionam com a autonomia.",
+    "direction": "Cinco cartões interativos apresentam os capítulos. Avance para a primeira situação cotidiana.",
+    "bridge": "Antes mesmo de nascer…"
+  },
+  "quadro": {
+    "id": 153,
+    "cena": 17,
+    "passo": 0,
+    "objeto": "ementa",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Cinco cartões interativos apresentam os capítulos. Avance para a primeira situação cotidiana."
+  },
+  "capitulos": [
+    {
+      "rotulo": "Aprender",
+      "pergunta": "Como aprendemos papéis de gênero?",
+      "inicio": 1,
+      "fim": 19,
+      "titulo": "A invenção do natural"
+    },
+    {
+      "rotulo": "Hierarquizar",
+      "pergunta": "Quando a diferença vira subordinação?",
+      "inicio": 20,
+      "fim": 39,
+      "titulo": "A construção da subordinação"
+    },
+    {
+      "rotulo": "Conquistar",
+      "pergunta": "Como a exclusão política foi contestada?",
+      "inicio": 40,
+      "fim": 60,
+      "titulo": "A conquista da cidadania"
+    },
+    {
+      "rotulo": "Investigar",
+      "pergunta": "O que os direitos garantem na prática?",
+      "inicio": 61,
+      "fim": 102,
+      "titulo": "O mundo que habitamos"
+    },
+    {
+      "rotulo": "Transformar",
+      "pergunta": "O que torna uma escolha realmente livre?",
+      "inicio": 103,
+      "fim": 152,
+      "titulo": "A liberdade de escolher"
+    }
+  ]
+}

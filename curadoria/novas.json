@@ -1,0 +1,11 @@
+[
+  {"id":3,"referencia":"festa","tipo":"Dinâmica","decisao":"Recriar a expectativa com a imagem de um bolo e duas fitas; a reportagem da BBC fornece o contexto."},
+  {"id":9,"referencia":"brinquedos","tipo":"Experimento mental","decisao":"BBC Stories, demonstração em inglês, 205 s. Adaptar a pergunta para Ana e João sem apresentar respostas como evidência científica."},
+  {"id":46,"referencia":"filme","tipo":"Dramatização","url":"https://www.youtube.com/watch?v=e88IJJv7PLQ","segundos":144,"decisao":"Trailer oficial da Universal Pictures Brasil. Alternativa autoral: comparar os métodos de mobilização em dois impressos sufragistas."},
+  {"id":56,"referencia":"globo56","tipo":"Síntese documental","decisao":"Contrapor o mandato de Antonieta à data do reconhecimento nacional."},
+  {"id":85,"referencia":"globo85","tipo":"Síntese documental","decisao":"Situar o protesto das mulheres afegãs no tempo; não simular depoimentos."},
+  {"id":91,"referencia":"globo91","tipo":"Síntese documental","decisao":"Preservar o caso de Poá sem identificar a estudante nem encenar sua voz."},
+  {"id":112,"referencia":"globo112","tipo":"Síntese documental","decisao":"Identificar a edição de 2019 antes do novo recorte de 2022."},
+  {"id":130,"referencia":"lu","tipo":"YouTube Shorts","url":"https://www.youtube.com/shorts/qFkk2JIxUS8","segundos":60,"decisao":"Lu Monteiro convida a valorizar o trabalho doméstico. Não classificar a autora como tradwife."},
+  {"id":131,"referencia":"jailine","tipo":"YouTube Shorts","url":"https://www.youtube.com/shorts/IZkMBtqfe7o","segundos":49,"decisao":"Jailine Nunes abre a questão da dependência financeira. A pergunta não prova as condições da própria autora."}
+]

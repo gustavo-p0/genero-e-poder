@@ -1,0 +1,1522 @@
+[
+  {
+    "id": 1,
+    "cena": 1,
+    "passo": 0,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duas faixas de papel cruzam o quadro à direita. Trocar as cores sem trocar os objetos. Fixar a câmera inicial para o retorno."
+  },
+  {
+    "id": 2,
+    "cena": 1,
+    "passo": 1,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duas faixas de papel cruzam o quadro à direita. Trocar as cores sem trocar os objetos. Fixar a câmera inicial para o retorno."
+  },
+  {
+    "id": 3,
+    "cena": 1,
+    "passo": 2,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "midia",
+    "acao": "Duas faixas de papel cruzam o quadro à direita. Trocar as cores sem trocar os objetos. Fixar a câmera inicial para o retorno."
+  },
+  {
+    "id": 4,
+    "cena": 1,
+    "passo": 3,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duas faixas de papel cruzam o quadro à direita. Trocar as cores sem trocar os objetos. Fixar a câmera inicial para o retorno."
+  },
+  {
+    "id": 5,
+    "cena": 1,
+    "passo": 4,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duas faixas de papel cruzam o quadro à direita. Trocar as cores sem trocar os objetos. Fixar a câmera inicial para o retorno."
+  },
+  {
+    "id": 6,
+    "cena": 1,
+    "passo": 5,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duas faixas de papel cruzam o quadro à direita. Trocar as cores sem trocar os objetos. Fixar a câmera inicial para o retorno."
+  },
+  {
+    "id": 7,
+    "cena": 1,
+    "passo": 6,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duas faixas de papel cruzam o quadro à direita. Trocar as cores sem trocar os objetos. Fixar a câmera inicial para o retorno."
+  },
+  {
+    "id": 8,
+    "cena": 1,
+    "passo": 7,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duas faixas de papel cruzam o quadro à direita. Trocar as cores sem trocar os objetos. Fixar a câmera inicial para o retorno."
+  },
+  {
+    "id": 9,
+    "cena": 2,
+    "passo": 0,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "midia",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 10,
+    "cena": 2,
+    "passo": 1,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 11,
+    "cena": 2,
+    "passo": 2,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 12,
+    "cena": 2,
+    "passo": 3,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 13,
+    "cena": 2,
+    "passo": 4,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 14,
+    "cena": 2,
+    "passo": 5,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 15,
+    "cena": 2,
+    "passo": 6,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 16,
+    "cena": 2,
+    "passo": 7,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 17,
+    "cena": 2,
+    "passo": 8,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 18,
+    "cena": 2,
+    "passo": 9,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 19,
+    "cena": 2,
+    "passo": 10,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Duplicar uma única faixa em camadas. Revelar uma dobra por conceito. Em Beauvoir, abrir uma página clara."
+  },
+  {
+    "id": 20,
+    "cena": 3,
+    "passo": 0,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 21,
+    "cena": 3,
+    "passo": 1,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 22,
+    "cena": 3,
+    "passo": 2,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 23,
+    "cena": 3,
+    "passo": 3,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 24,
+    "cena": 3,
+    "passo": 4,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 25,
+    "cena": 3,
+    "passo": 5,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 26,
+    "cena": 3,
+    "passo": 6,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 27,
+    "cena": 3,
+    "passo": 7,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 28,
+    "cena": 3,
+    "passo": 8,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 29,
+    "cena": 3,
+    "passo": 9,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 30,
+    "cena": 3,
+    "passo": 10,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Vista superior. Uma linha separa casa e praça. A mesma superfície se desdobra em duas páginas para 1789 e 1791."
+  },
+  {
+    "id": 31,
+    "cena": 4,
+    "passo": 0,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 32,
+    "cena": 4,
+    "passo": 1,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 33,
+    "cena": 4,
+    "passo": 2,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 34,
+    "cena": 4,
+    "passo": 3,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 35,
+    "cena": 4,
+    "passo": 4,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 36,
+    "cena": 4,
+    "passo": 5,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 37,
+    "cena": 4,
+    "passo": 6,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 38,
+    "cena": 4,
+    "passo": 7,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 39,
+    "cena": 4,
+    "passo": 8,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Sobre a página, desenhar dois lugares de igual tamanho. Elevar um apenas em 34. Em 35, ligar a decisão de um à posição do outro."
+  },
+  {
+    "id": 40,
+    "cena": 5,
+    "passo": 0,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 41,
+    "cena": 5,
+    "passo": 1,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 42,
+    "cena": 5,
+    "passo": 2,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 43,
+    "cena": 5,
+    "passo": 3,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 44,
+    "cena": 5,
+    "passo": 4,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 45,
+    "cena": 5,
+    "passo": 5,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 46,
+    "cena": 5,
+    "passo": 6,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "midia",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 47,
+    "cena": 5,
+    "passo": 7,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 48,
+    "cena": 5,
+    "passo": 8,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "O papel se estende em duas colunas para Fawcett e Pankhurst. Conservar os dois nomes durante o contraste. Apagar o fundo antes da mídia."
+  },
+  {
+    "id": 49,
+    "cena": 6,
+    "passo": 0,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 50,
+    "cena": 6,
+    "passo": 1,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 51,
+    "cena": 6,
+    "passo": 2,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 52,
+    "cena": 6,
+    "passo": 3,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 53,
+    "cena": 6,
+    "passo": 4,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 54,
+    "cena": 6,
+    "passo": 5,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 55,
+    "cena": 6,
+    "passo": 6,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "arquivo",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 56,
+    "cena": 6,
+    "passo": 7,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "midia",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 57,
+    "cena": 6,
+    "passo": 8,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 58,
+    "cena": 6,
+    "passo": 9,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 59,
+    "cena": 6,
+    "passo": 10,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 60,
+    "cena": 6,
+    "passo": 11,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Deslocar o documento na horizontal, uma data por parada. Na última, dobrar a folha em assento. Retratos somente com crédito e licença."
+  },
+  {
+    "id": 61,
+    "cena": 7,
+    "passo": 0,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 62,
+    "cena": 7,
+    "passo": 1,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 63,
+    "cena": 7,
+    "passo": 2,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 64,
+    "cena": 7,
+    "passo": 3,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 65,
+    "cena": 7,
+    "passo": 4,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 66,
+    "cena": 7,
+    "passo": 5,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 67,
+    "cena": 7,
+    "passo": 6,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 68,
+    "cena": 7,
+    "passo": 7,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 69,
+    "cena": 7,
+    "passo": 8,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 70,
+    "cena": 7,
+    "passo": 9,
+    "objeto": "camara",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Grade esquemática de 27 × 19 lugares. Acender 109, voltar a 90 e acrescentar 19. Cor e preenchimento distinguem contagens."
+  },
+  {
+    "id": 71,
+    "cena": 8,
+    "passo": 0,
+    "objeto": "mundo",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Dissolver completamente a grade brasileira. Mostrar um arco de 99 graus para 27,5%. Trocar fonte e data junto com a escala."
+  },
+  {
+    "id": 72,
+    "cena": 8,
+    "passo": 1,
+    "objeto": "mundo",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Dissolver completamente a grade brasileira. Mostrar um arco de 99 graus para 27,5%. Trocar fonte e data junto com a escala."
+  },
+  {
+    "id": 73,
+    "cena": 8,
+    "passo": 2,
+    "objeto": "mundo",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Dissolver completamente a grade brasileira. Mostrar um arco de 99 graus para 27,5%. Trocar fonte e data junto com a escala."
+  },
+  {
+    "id": 74,
+    "cena": 8,
+    "passo": 3,
+    "objeto": "mundo",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Dissolver completamente a grade brasileira. Mostrar um arco de 99 graus para 27,5%. Trocar fonte e data junto com a escala."
+  },
+  {
+    "id": 75,
+    "cena": 8,
+    "passo": 4,
+    "objeto": "mundo",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Dissolver completamente a grade brasileira. Mostrar um arco de 99 graus para 27,5%. Trocar fonte e data junto com a escala."
+  },
+  {
+    "id": 76,
+    "cena": 8,
+    "passo": 5,
+    "objeto": "mundo",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Dissolver completamente a grade brasileira. Mostrar um arco de 99 graus para 27,5%. Trocar fonte e data junto com a escala."
+  },
+  {
+    "id": 77,
+    "cena": 9,
+    "passo": 0,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 78,
+    "cena": 9,
+    "passo": 1,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 79,
+    "cena": 9,
+    "passo": 2,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 80,
+    "cena": 9,
+    "passo": 3,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 81,
+    "cena": 9,
+    "passo": 4,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 82,
+    "cena": 9,
+    "passo": 5,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 83,
+    "cena": 9,
+    "passo": 6,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 84,
+    "cena": 9,
+    "passo": 7,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 85,
+    "cena": 9,
+    "passo": 8,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "midia",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 86,
+    "cena": 9,
+    "passo": 9,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 87,
+    "cena": 9,
+    "passo": 10,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 88,
+    "cena": 9,
+    "passo": 11,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 89,
+    "cena": 9,
+    "passo": 12,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Corte para uma carteira escolar, à altura dos olhos. Contrair a luz da janela em 81. Câmera parada durante os relatos."
+  },
+  {
+    "id": 90,
+    "cena": 10,
+    "passo": 0,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 91,
+    "cena": 10,
+    "passo": 1,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "midia",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 92,
+    "cena": 10,
+    "passo": 2,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 93,
+    "cena": 10,
+    "passo": 3,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 94,
+    "cena": 10,
+    "passo": 4,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 95,
+    "cena": 10,
+    "passo": 5,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 96,
+    "cena": 10,
+    "passo": 6,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 97,
+    "cena": 10,
+    "passo": 7,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 98,
+    "cena": 10,
+    "passo": 8,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 99,
+    "cena": 10,
+    "passo": 9,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 100,
+    "cena": 10,
+    "passo": 10,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 101,
+    "cena": 10,
+    "passo": 11,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 102,
+    "cena": 10,
+    "passo": 12,
+    "objeto": "escola",
+    "luz": "janela",
+    "camera": "carteira",
+    "composicao": "objeto",
+    "acao": "Reabrir a luz sobre a mesma carteira. Manter o quadro e substituir apenas o contexto. Em 94, duas vozes ocupam lados distintos."
+  },
+  {
+    "id": 103,
+    "cena": 11,
+    "passo": 0,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 104,
+    "cena": 11,
+    "passo": 1,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 105,
+    "cena": 11,
+    "passo": 2,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 106,
+    "cena": 11,
+    "passo": 3,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 107,
+    "cena": 11,
+    "passo": 4,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 108,
+    "cena": 11,
+    "passo": 5,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 109,
+    "cena": 11,
+    "passo": 6,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 110,
+    "cena": 11,
+    "passo": 7,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 111,
+    "cena": 11,
+    "passo": 8,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 112,
+    "cena": 11,
+    "passo": 9,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "midia",
+    "acao": "Projetar a sombra do assento sobre uma agenda semanal. Marcar a sobreposição entre aula e cuidado."
+  },
+  {
+    "id": 113,
+    "cena": 12,
+    "passo": 0,
+    "objeto": "horas",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Duas barras com origem comum e teto de 24 h. Usar 21,3 e 11,7. Destacar só o intervalo entre as pontas em 115."
+  },
+  {
+    "id": 114,
+    "cena": 12,
+    "passo": 1,
+    "objeto": "horas",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Duas barras com origem comum e teto de 24 h. Usar 21,3 e 11,7. Destacar só o intervalo entre as pontas em 115."
+  },
+  {
+    "id": 115,
+    "cena": 12,
+    "passo": 2,
+    "objeto": "horas",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Duas barras com origem comum e teto de 24 h. Usar 21,3 e 11,7. Destacar só o intervalo entre as pontas em 115."
+  },
+  {
+    "id": 116,
+    "cena": 12,
+    "passo": 3,
+    "objeto": "horas",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Duas barras com origem comum e teto de 24 h. Usar 21,3 e 11,7. Destacar só o intervalo entre as pontas em 115."
+  },
+  {
+    "id": 117,
+    "cena": 12,
+    "passo": 4,
+    "objeto": "horas",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Duas barras com origem comum e teto de 24 h. Usar 21,3 e 11,7. Destacar só o intervalo entre as pontas em 115."
+  },
+  {
+    "id": 118,
+    "cena": 12,
+    "passo": 5,
+    "objeto": "horas",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "dados",
+    "acao": "Duas barras com origem comum e teto de 24 h. Usar 21,3 e 11,7. Destacar só o intervalo entre as pontas em 115."
+  },
+  {
+    "id": 119,
+    "cena": 13,
+    "passo": 0,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 120,
+    "cena": 13,
+    "passo": 1,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 121,
+    "cena": 13,
+    "passo": 2,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 122,
+    "cena": 13,
+    "passo": 3,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 123,
+    "cena": 13,
+    "passo": 4,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 124,
+    "cena": 13,
+    "passo": 5,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 125,
+    "cena": 13,
+    "passo": 6,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 126,
+    "cena": 13,
+    "passo": 7,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 127,
+    "cena": 13,
+    "passo": 8,
+    "objeto": "agenda",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Uma tarefa muda de coluna, mas permanece no quadro. Na delegação abrir uma terceira coluna para a trabalhadora."
+  },
+  {
+    "id": 128,
+    "cena": 14,
+    "passo": 0,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 129,
+    "cena": 14,
+    "passo": 1,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 130,
+    "cena": 14,
+    "passo": 2,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "midia",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 131,
+    "cena": 14,
+    "passo": 3,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "midia",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 132,
+    "cena": 14,
+    "passo": 4,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 133,
+    "cena": 14,
+    "passo": 5,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 134,
+    "cena": 14,
+    "passo": 6,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 135,
+    "cena": 14,
+    "passo": 7,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 136,
+    "cena": 14,
+    "passo": 8,
+    "objeto": "pagina",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Moldura vertical fixa. Em 130 e 131 conservar o mesmo cotidiano e revelar recursos e alternativas fora da moldura."
+  },
+  {
+    "id": 137,
+    "cena": 15,
+    "passo": 0,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 138,
+    "cena": 15,
+    "passo": 1,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 139,
+    "cena": 15,
+    "passo": 2,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 140,
+    "cena": 15,
+    "passo": 3,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 141,
+    "cena": 15,
+    "passo": 4,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 142,
+    "cena": 15,
+    "passo": 5,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 143,
+    "cena": 15,
+    "passo": 6,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 144,
+    "cena": 15,
+    "passo": 7,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 145,
+    "cena": 15,
+    "passo": 8,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 146,
+    "cena": 15,
+    "passo": 9,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 147,
+    "cena": 15,
+    "passo": 10,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 148,
+    "cena": 15,
+    "passo": 11,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "A moldura se desfaz em tiras. Recolocar as frases em aspas sobre as fitas. Retirar uma limitação a cada avanço."
+  },
+  {
+    "id": 149,
+    "cena": 16,
+    "passo": 0,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Restaurar os parâmetros iniciais sem viagem de câmera. No encerramento retirar as cores e manter a pergunta. Abrir créditos sob demanda."
+  },
+  {
+    "id": 150,
+    "cena": 16,
+    "passo": 1,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Restaurar os parâmetros iniciais sem viagem de câmera. No encerramento retirar as cores e manter a pergunta. Abrir créditos sob demanda."
+  },
+  {
+    "id": 151,
+    "cena": 16,
+    "passo": 2,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Restaurar os parâmetros iniciais sem viagem de câmera. No encerramento retirar as cores e manter a pergunta. Abrir créditos sob demanda."
+  },
+  {
+    "id": 152,
+    "cena": 16,
+    "passo": 3,
+    "objeto": "fita",
+    "luz": "lateral",
+    "camera": "frontal",
+    "composicao": "objeto",
+    "acao": "Restaurar os parâmetros iniciais sem viagem de câmera. No encerramento retirar as cores e manter a pergunta. Abrir créditos sob demanda."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "name":"genero-e-poder",
+  "private":true,
+  "version":"1.0.0",
+  "type":"module",
+  "scripts":{
+    "dev":"vite --host 127.0.0.1",
+    "build":"vite build",
+    "preview":"vite preview --host 127.0.0.1",
+    "sala":"node scripts/sala.mjs",
+    "test":"vitest run .test.ts",
+    "test:e2e":"playwright test",
+    "lint":"biome lint src tests scripts",
+    "typecheck":"tsc --noEmit"
+  },
+  "dependencies":{
+    "@fontsource-variable/newsreader":"^5.2.0",
+    "@fontsource-variable/dm-sans":"^5.2.0",
+    "@vimeo/player":"^2.29.0",
+    "three":"^0.180.0"
+  },
+  "devDependencies":{
+    "@biomejs/biome":"^2.2.0",
+    "@playwright/test":"latest",
+    "@types/node":"^24.0.0",
+    "@types/three":"^0.180.0",
+    "@types/vimeo__player":"^2.18.0",
+    "@types/youtube":"^0.1.0",
+    "typescript":"~5.9.3",
+    "vite":"^7.3.5",
+    "vitest":"^4.1.6"
+  }
+}

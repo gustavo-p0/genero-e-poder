@@ -1,0 +1,246 @@
+body.apresentador {
+  overflow: auto;
+  background:
+    radial-gradient(ellipse 60% 50% at 88% 4%, rgba(159, 218, 206, .1), transparent 65%),
+    var(--petroleo);
+}
+#apresentador {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: clamp(18px, 3vw, 36px);
+}
+#mesa[hidden], #cobertura[hidden] { display: none; }
+.mesa-espera {
+  max-width: 620px;
+  margin: 10vh auto 0;
+  padding: 28px;
+  border: 1px solid rgba(159, 218, 206, .3);
+  border-radius: 14px;
+  background: rgba(11, 30, 38, .72);
+}
+.mesa-espera h1 { margin: 0 0 .8rem; font-family: var(--serif); font-weight: 540; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.05; }
+.mesa-espera p { margin: 0; line-height: 1.5; color: rgba(250, 245, 222, .82); }
+
+.cobertura {
+  max-width: 760px;
+  margin: 8vh auto 0;
+  padding: clamp(24px, 4vw, 44px);
+  border: 1px solid rgba(159, 218, 206, .35);
+  border-radius: 16px;
+  background: rgba(11, 30, 38, .82);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .4);
+}
+.cobertura-selo {
+  margin: 0 0 1rem;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--argila);
+}
+.cobertura h1 {
+  margin: 0 0 1rem;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 540;
+  line-height: 1;
+}
+.cobertura-texto { line-height: 1.5; color: rgba(250, 245, 222, .9); }
+.cobertura-monitor {
+  margin: 1.4rem 0 0;
+  padding: .7rem .9rem;
+  border-radius: 8px;
+  background: rgba(159, 218, 206, .1);
+  color: var(--menta);
+  font-size: .9rem;
+}
+.cobertura-motivo {
+  min-height: 1.2em;
+  margin: .7rem 0 0;
+  color: var(--argila);
+  font-size: .9rem;
+  line-height: 1.4;
+}
+.cobertura-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .7rem;
+  margin-top: 1.2rem;
+}
+.cobertura-link { color: var(--menta); font-size: .9rem; }
+.cobertura-dica { margin-top: 1.2rem; font-size: .84rem; line-height: 1.5; color: rgba(250, 245, 222, .66); }
+.cobertura-sync {
+  margin: 1.4rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(250, 245, 222, .14);
+  font-size: .84rem;
+  color: var(--menta);
+}
+
+.mesa-btn {
+  padding: .55em 1em;
+  border-radius: 999px;
+  border: 1px solid rgba(159, 218, 206, .5);
+  background: rgba(159, 218, 206, .08);
+  color: var(--marfim);
+  font-family: var(--sans);
+  font-size: .88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.mesa-btn:hover:not(:disabled) { background: rgba(159, 218, 206, .2); }
+.mesa-btn:disabled { opacity: .45; cursor: not-allowed; }
+.mesa-btn-primario { background: var(--argila); border-color: var(--argila); color: var(--petroleo); font-weight: 800; }
+.mesa-btn-primario:hover:not(:disabled) { background: #f4ac87; }
+.mesa-btn-fantasma { background: transparent; }
+
+.mesa-topo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(159, 218, 206, .25);
+}
+.mesa-marca {
+  margin: 0;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--argila);
+}
+.mesa-capitulo {
+  margin: .35rem 0 0;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.6vw, 2.3rem);
+  line-height: 1.05;
+}
+.mesa-status { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.mesa-chip {
+  padding: .4em .85em;
+  border-radius: 999px;
+  border: 1px solid rgba(250, 245, 222, .2);
+  font-size: .8rem;
+  white-space: nowrap;
+}
+.mesa-ok { border-color: rgba(159, 218, 206, .55); color: var(--menta); }
+.mesa-off { border-color: rgba(237, 152, 109, .7); color: var(--argila); }
+
+.mesa-controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  margin: 1rem 0 1.2rem;
+}
+.mesa-erro { flex-basis: 100%; min-height: 1em; margin: .1rem 0 0; color: var(--argila); font-size: .82rem; }
+.mesa-ir { display: flex; align-items: center; gap: .4rem; margin-left: auto; }
+.mesa-ir label { display: flex; align-items: center; gap: .4rem; font-size: .82rem; color: rgba(250, 245, 222, .78); }
+.mesa-ir input {
+  width: 5.2em;
+  padding: .45em .6em;
+  border-radius: 8px;
+  border: 1px solid rgba(159, 218, 206, .45);
+  background: var(--petroleo-2);
+  color: var(--marfim);
+}
+.mesa-ir input:disabled { opacity: .45; }
+
+.mesa-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, .85fr);
+  gap: clamp(16px, 2.4vw, 28px);
+  align-items: start;
+}
+.mesa-atual, .mesa-proxima, .mesa-atalhos {
+  padding: clamp(16px, 2vw, 24px);
+  border-radius: 14px;
+  border: 1px solid rgba(250, 245, 222, .14);
+  background: rgba(11, 30, 38, .72);
+}
+.mesa-atual { border-top: 3px solid var(--argila); }
+.mesa-sobretitulo {
+  margin: 0 0 .35rem;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--menta);
+}
+.mesa-meta { margin: 0 0 .5rem; font-size: .82rem; color: rgba(250, 245, 222, .72); }
+.mesa-atual h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 3.2vw, 2.6rem);
+  font-weight: 540;
+  line-height: 1.05;
+}
+.mesa-sub { margin: .5rem 0 0; font-family: var(--serif); font-size: 1.15rem; color: rgba(250, 245, 222, .88); }
+.mesa-conceito, .mesa-midia-info { margin: .8rem 0 0; font-size: .86rem; line-height: 1.4; color: rgba(250, 245, 222, .84); }
+.mesa-conceito span, .mesa-midia-info span {
+  display: inline-block;
+  margin-right: .35em;
+  padding: .15em .55em;
+  border-radius: 999px;
+  background: rgba(159, 218, 206, .16);
+  color: var(--menta);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.mesa-bloco { margin-top: 1.1rem; }
+.mesa-bloco h3, .mesa-atalhos h3, .mesa-proxima h3 {
+  margin: 0 0 .35rem;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--argila);
+}
+.mesa-bloco p { margin: 0; font-size: 1rem; line-height: 1.5; }
+.mesa-fala p { font-family: var(--serif); font-size: 1.28rem; line-height: 1.32; color: var(--marfim); }
+.mesa-notas {
+  padding: 1rem 1.1rem;
+  border-radius: 10px;
+  border-left: 3px solid var(--menta);
+  background: rgba(159, 218, 206, .08);
+}
+.mesa-notas h3 { color: var(--menta); }
+.mesa-notas p { font-size: 1.04rem; }
+.mesa-bloco ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; font-size: .86rem; line-height: 1.45; color: rgba(250, 245, 222, .84); }
+
+.mesa-lado { display: grid; gap: 1rem; }
+.mesa-troca {
+  margin: 0;
+  padding: .8rem 1rem;
+  border-radius: 10px;
+  background: var(--argila);
+  color: var(--petroleo);
+  font-size: .92rem;
+  line-height: 1.35;
+}
+.mesa-proxima { border-top: 3px solid var(--menta); }
+.mesa-prox-id { margin: 0 0 .4rem; font-size: .78rem; color: var(--menta); }
+.mesa-proxima h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  font-weight: 540;
+  line-height: 1.08;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--marfim);
+}
+.mesa-prox-sub { margin: .5rem 0 0; font-size: .9rem; line-height: 1.45; color: rgba(250, 245, 222, .82); }
+.mesa-prox-midia { margin: .7rem 0 0; font-size: .8rem; line-height: 1.4; color: var(--argila); }
+.mesa-atalhos p { margin: 0 0 .6rem; font-size: .82rem; line-height: 1.5; color: rgba(250, 245, 222, .76); }
+.mesa-atalhos .mesa-privacidade { margin: 0; color: var(--menta); }
+
+@media (max-width: 860px) {
+  .mesa-grade { grid-template-columns: 1fr; }
+  .mesa-ir { margin-left: 0; }
+}

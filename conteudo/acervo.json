@@ -1,0 +1,338 @@
+[
+  {
+    "id": 0,
+    "file": "/arte/0.png",
+    "label": "Olympe de Gouges · Alexander Kucharsky",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges.png"
+  },
+  {
+    "id": 1,
+    "file": "/arte/1.webp",
+    "label": "Antonieta de Barros · Instituto Histórico e Geográfico de Santa Catarina",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Antonieta_de_Barros.webp"
+  },
+  {
+    "id": 2,
+    "file": "/arte/2.jpg",
+    "label": "Bertha Lutz · Autor desconhecido, restauração Adam Cuerden",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Bertha_Lutz_1925.jpg"
+  },
+  {
+    "id": 3,
+    "file": "/arte/3.jpg",
+    "label": "Carlota P. de Queirós · Autor desconhecido",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Carlota_Pereira_de_Queiroz_1920%27s.jpg"
+  },
+  {
+    "id": 4,
+    "file": "/arte/4.jpg",
+    "label": "Leolinda Daltro · Autor desconhecido",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Leolinda_Daltro_%281933%29.jpg"
+  },
+  {
+    "id": 5,
+    "file": "/arte/5.jpg",
+    "label": "Votes for Women · Hilda Dallas",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Votes_For_Women.jpg"
+  },
+  {
+    "id": 6,
+    "file": "/arte/6.jpg",
+    "label": "Panfleto sufragista · Autoria desconhecida",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Suffragette_handbill.jpg"
+  },
+  {
+    "id": 7,
+    "file": "/arte/7.jpg",
+    "label": "Millicent Fawcett · Bain News Service / Elliott & Fry, rest. Adam Cuerden",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Millicent_Fawcett.jpg"
+  },
+  {
+    "id": 8,
+    "file": "/arte/8.jpg",
+    "label": "Emmeline Pankhurst · Matzene, Chicago, rest. Adam Cuerden",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst%2C_seated_%281913%29.jpg"
+  },
+  {
+    "id": 9,
+    "file": "/arte/9.jpg",
+    "label": "Declaração de 1789 · Jean-Jacques-François Le Barbier",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg"
+  },
+  {
+    "id": 10,
+    "file": "/arte/10.png",
+    "label": "Simone de Beauvoir · Moshe Milner",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Simone_de_Beauvoir2.png"
+  },
+  {
+    "id": 11,
+    "file": "/arte/11.jpg",
+    "label": "Bolo de chá de revelação · Mack Male",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gender-reveal-cake.jpg"
+  },
+  {
+    "id": 12,
+    "file": "/arte/plenario.webp",
+    "label": "Plenário da Câmara, 2015 · Wilson Dias / Agência Brasil",
+    "license": "CC BY 3.0 BR",
+    "url": "https://commons.wikimedia.org/wiki/File:976088-16092015-_wdo6763.jpg"
+  },
+  {
+    "id": 13,
+    "file": "/arte/assembleia.webp",
+    "label": "O juramento do jogo da péla · Jacques-Louis David",
+    "license": "Domínio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Serment_du_Jeu_de_Paume_-_Jacques-Louis_David.jpg"
+  },
+  {
+    "id": 14,
+    "file": "/arte/marcha.webp",
+    "label": "Emmeline Pankhurst em Nova York, 1913 · Topical Press Agency",
+    "license": "Domínio público nos EUA",
+    "url": "https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst_addresses_crowd.jpg"
+  },
+  {
+    "id": 15,
+    "file": "/arte/festa.webp",
+    "label": "Chá de revelação · Samuel Lopez Cruz / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/couple-embraced-in-pink-smoke-with-baby-blocks-EFe9pt1M35A"
+  },
+  {
+    "id": 16,
+    "file": "/arte/brincar.webp",
+    "label": "Crianças brincando · Katherine Hanlon / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/children-playing-with-bubbles-in-garden-xaG8oaZD7ss"
+  },
+  {
+    "id": 17,
+    "file": "/arte/tinta.webp",
+    "label": "Tinta azul na mão · Phil Hearing / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/person-with-blue-paint-on-hand-cylPETXS7is"
+  },
+  {
+    "id": 18,
+    "file": "/arte/escola.webp",
+    "label": "Sala de aula vazia · 2y.kang / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/an-empty-classroom-with-wooden-desks-and-windows-dFohf_GUZJ0"
+  },
+  {
+    "id": 19,
+    "file": "/arte/cabul.webp",
+    "label": "Vista urbana no Afeganistão · Mohammad Hussaini / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-view-of-a-city-with-mountains-in-the-background-9UZ8sOnrnrs"
+  },
+  {
+    "id": 20,
+    "file": "/arte/janela.webp",
+    "label": "À janela · Cristina Gottardi / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/woman-standing-in-front-glass-window-F-PJ9hl6J3I"
+  },
+  {
+    "id": 21,
+    "file": "/arte/mesa.webp",
+    "label": "Carteiras ao sol · Jun Ren / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/sunlight-streams-into-an-empty-classroom-with-desks-RTFX0TQHXko"
+  },
+  {
+    "id": 22,
+    "file": "/arte/pia.webp",
+    "label": "Pia da cozinha · Zahraa Hassan / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-kitchen-sink-with-dishes-drying-a8Uh-i1tZbg"
+  },
+  {
+    "id": 23,
+    "file": "/arte/dividir.webp",
+    "label": "Lavar a louça em família · CDC / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/man-in-gray-long-sleeve-shirt-holding-baby-in-red-and-white-long-sleeve-shirt-aeh1dbI_a7I"
+  },
+  {
+    "id": 24,
+    "file": "/arte/roupa.webp",
+    "label": "Roupa dobrada · Dan Gold / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/person-holding-knitted-textiles-aJN-jjFLyCU"
+  },
+  {
+    "id": 25,
+    "file": "/arte/tempo.webp",
+    "label": "Relógio de bolso · Callum Mullin / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-hanging-silver-pocket-watch-on-a-black-background-pmPpEV_axqo"
+  },
+  {
+    "id": 26,
+    "file": "/arte/homem.webp",
+    "label": "Retrato em contraluz · Lucas Gouvêa / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/man-wearing-black-shirt-aoEwuEH7YAs"
+  },
+  {
+    "id": 27,
+    "file": "/arte/pai.webp",
+    "label": "De mãos dadas · Andrik Langfield / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-person-holding-the-hand-of-a-child-Up9rQ3pk9XQ"
+  },
+  {
+    "id": 28,
+    "file": "/arte/casa.webp",
+    "label": "Trabalho e família · Annie Spratt / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/woman-holding-baby-while-talking-on-phone-HGgTL5evJ3U"
+  },
+  {
+    "id": 29,
+    "file": "/arte/filho.webp",
+    "label": "Caminhada à beira-mar · Tim Mossholder / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-person-and-a-child-walking-on-the-beach-4VkGIl-2z18"
+  },
+  {
+    "id": 30,
+    "file": "/arte/parlamento.webp",
+    "label": "Lugares de decisão · Joakim Honkasalo / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/low-light-photography-of-armchairs-in-front-of-desk-DurC25GdOvk"
+  },
+  {
+    "id": 31,
+    "file": "/arte/londres.webp",
+    "label": "Palácio de Westminster · Eduard Pretsi / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/big-ben-and-the-houses-of-parliament-in-london-Uz6JdUfiAUI"
+  },
+  {
+    "id": 32,
+    "file": "/arte/brasilia.webp",
+    "label": "Congresso Nacional · Ana Soares / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/brazils-national-congress-building-under-a-blue-sky-IS-4aeU82-o"
+  },
+  {
+    "id": 33,
+    "file": "/arte/urna.webp",
+    "label": "Votação · fotografia ilustrativa · Arnaud Jaegers / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/person-dropping-envelope-into-ballot-box-IBWJsMObnnU"
+  },
+  {
+    "id": 34,
+    "file": "/arte/cadeira.webp",
+    "label": "Cadeira vazia · Allec Gomes / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/vacant-brown-wooden-armless-chair-9xpnmt41NKM"
+  },
+  {
+    "id": 35,
+    "file": "/arte/papel.webp",
+    "label": "Textura de papel · SJ Objio / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/crumpled-beige-parchment-paper-texture-XFWiZTa2Ub0"
+  },
+  {
+    "id": 36,
+    "file": "/arte/mundo.webp",
+    "label": "Terra à noite · NASA / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/photo-of-outer-space-Q1p7bh3SHj8"
+  },
+  {
+    "id": 37,
+    "file": "/arte/mao.webp",
+    "label": "Uma criança segura um dedo · Rohit Dey / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/an-adult-holds-a-childs-hand-against-a-dark-background-uEcMjmfOJ54"
+  },
+  {
+    "id": 38,
+    "file": "/arte/duas.webp",
+    "label": "Duas cadeiras · engin akyurt / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/two-black-and-white-folding-chairs-on-beach-during-daytime-2-eCuma3qO0"
+  },
+  {
+    "id": 39,
+    "file": "/arte/cozinha.webp",
+    "label": "Na cozinha · Douglas Fehr / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-woman-in-a-kitchen-chopping-vegetables-on-a-cutting-board-4nk7VPj_m6g"
+  },
+  {
+    "id": 40,
+    "file": "/arte/silhueta.webp",
+    "label": "Sombra na cortina · Brooke Balentine / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/silhouette-of-a-woman-smelling-flowers-against-a-curtain-f9a57jGYdg4"
+  },
+  {
+    "id": 41,
+    "file": "/arte/bebe.webp",
+    "label": "Mãos em preto e branco · Muhamad Harun Rabiyudin / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-black-and-white-photo-of-a-person-holding-a-babys-hand-t1kqxJVkbUs"
+  },
+  {
+    "id": 42,
+    "file": "/arte/fita.webp",
+    "label": "Fitas vermelhas · Liana S / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/red-ribbons-against-a-dark-background-Voq0zlOPX5o"
+  },
+  {
+    "id": 43,
+    "file": "/arte/carro.webp",
+    "label": "Carrinhos de brinquedo · Sandy Millar / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/child-playing-with-two-assorted-color-car-plastic-toys-on-brown-wooden-table-nuS2GDpCDoI"
+  },
+  {
+    "id": 44,
+    "file": "/arte/estudo.webp",
+    "label": "Estudar à noite · Карина Низаметдинова / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-person-sitting-in-front-of-a-laptop-computer-TtAHLsnbz3o"
+  },
+  {
+    "id": 45,
+    "file": "/arte/roupinhas.webp",
+    "label": "Roupas de bebê · jackson kondili / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/baby-clothes-hanging-on-a-rack-with-shoes-below-shoes-x5VhI538fII"
+  },
+  {
+    "id": 46,
+    "file": "/arte/massa.webp",
+    "label": "Preparo da massa · Mae Mu / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/person-pouring-flour-on-table-beside-eggs-and-whisk-rgRbqFweGF0"
+  },
+  {
+    "id": 47,
+    "file": "/arte/sombra.webp",
+    "label": "Perfil em silhueta · Jessica Felicio / Unsplash",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/woman-silhouette-against-overcast-sky-FjvXUeYf1AA"
+  }
+]

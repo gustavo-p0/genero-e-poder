@@ -1,0 +1,143 @@
+{
+  "geradoEm": "2026-12-16T17:42:17.455Z",
+  "linhas": 152,
+  "colunas": [
+    "id",
+    "integrante",
+    "capitulo",
+    "titulo",
+    "conceito",
+    "cena",
+    "motivo",
+    "fontes",
+    "midia_id",
+    "midia_tipo",
+    "midia_estado",
+    "quadro_objeto",
+    "quadro_composicao",
+    "quadro_acao",
+    "fala_original",
+    "fala_ponte",
+    "fala_arquivo",
+    "status_auditoria"
+  ],
+  "integrantes": {
+    "1": 19,
+    "2": 20,
+    "3": 21,
+    "4": 42,
+    "5": 50
+  },
+  "cenas": 16,
+  "fontesResolvidas": [
+    "autonomia",
+    "beauvoir",
+    "br",
+    "brinquedos",
+    "camara",
+    "camara22",
+    "costa",
+    "festa",
+    "filme",
+    "fr",
+    "globo112",
+    "globo56",
+    "globo85",
+    "globo91",
+    "grupo",
+    "hirata",
+    "ibge",
+    "ipu",
+    "jailine",
+    "lu",
+    "olympe",
+    "onu",
+    "scott",
+    "sufragio",
+    "terror",
+    "trad",
+    "tse",
+    "uk",
+    "unicef"
+  ],
+  "totalFontesCadastro": 29,
+  "midias": [
+    {
+      "id": 3,
+      "tipo": "imagem",
+      "estado": "validado",
+      "segundos": null
+    },
+    {
+      "id": 9,
+      "tipo": "youtube",
+      "estado": "reprodução parcial; fim não confirmado",
+      "segundos": 205
+    },
+    {
+      "id": 46,
+      "tipo": "youtube",
+      "estado": "reprodução parcial; fim não confirmado",
+      "segundos": 144
+    },
+    {
+      "id": 56,
+      "tipo": "sintese",
+      "estado": "bloqueado",
+      "segundos": 226.726
+    },
+    {
+      "id": 85,
+      "tipo": "sintese",
+      "estado": "bloqueado",
+      "segundos": 139.573
+    },
+    {
+      "id": 91,
+      "tipo": "sintese",
+      "estado": "bloqueado",
+      "segundos": 152.652
+    },
+    {
+      "id": 112,
+      "tipo": "sintese",
+      "estado": "bloqueado",
+      "segundos": 156.758
+    },
+    {
+      "id": 130,
+      "tipo": "youtube",
+      "estado": "publicação e duração conferidas; testar na rede da sala",
+      "segundos": 60
+    },
+    {
+      "id": 131,
+      "tipo": "youtube",
+      "estado": "publicação e duração conferidas; testar na rede da sala",
+      "segundos": 49
+    }
+  ],
+  "checks": {
+    "camara.grade": true,
+    "camara.2026": true,
+    "camara.2022": true,
+    "camara.diferenca": true,
+    "camara.parcela21_2": true,
+    "camara.crescimento21_1": true,
+    "ipu.percentual": true,
+    "ipu.arco99": true,
+    "unicef.2_6_milhoes": true,
+    "ibge.horas": true,
+    "ibge.diferenca576": true,
+    "datas.camara": true,
+    "datas.ipu": true,
+    "datas.unicef": true,
+    "datas.ibge": true,
+    "silvera.silveira.fonte": true,
+    "silvera.silveira.creditos": true,
+    "beauvoir.parafrase": true,
+    "midias.ate300s": true
+  },
+  "falhas": [],
+  "resultado": "aprovado"
+}

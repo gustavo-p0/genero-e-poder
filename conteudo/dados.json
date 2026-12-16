@@ -1,0 +1,6 @@
+{
+  "camara":{"total":513,"eleitas2022":90,"eleitas2026":109,"colunas":27,"fonte":"Agência Câmara · Brasil · Deputadas federais eleitas","decimais":1,"url":"https://www.camara.leg.br/noticias/1309285-com-109-deputadas-eleitas-bancada-feminina-cresce-211-na-camara","anterior":"https://www.camara.leg.br/comprove/1308777-e-fato-que-o-brasil-tem-baixa-representatividade-feminina-no-parlamento"},
+  "ipu":{"assentos":43995,"mulheres":12082,"percentualPublicado":27.5,"decimais":1,"fonte":"IPU · Parlamentos nacionais · Todas as câmaras · 1º jan. 2026","url":"https://data.ipu.org/women-averages/?date_month=01&date_year=2026"},
+  "unicef":{"limiteInferior":2600000,"desde":2021,"fonte":"UNICEF · Meninas sem acesso ao ensino secundário no Afeganistão desde 2021 · 14 ago. 2026","url":"https://www.unicef.org/press-releases/more-26-million-girls-afghanistan-have-been-denied-secondary-education-2021"},
+  "ibge":{"mulheres":21.3,"homens":11.7,"maximo":24,"fonte":"IBGE · PNAD Contínua 2022 · Brasil · 14 anos ou mais · Afazeres domésticos e/ou cuidados · Horas por semana","decimais":1,"url":"https://sidra.ibge.gov.br/tabela/7015"}
+}

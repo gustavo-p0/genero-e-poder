@@ -1,0 +1,1168 @@
+{
+  "executadoEm": "2026-12-16T17:46:52.302Z",
+  "equipamento": {
+    "so": "27.3",
+    "build": "26C62",
+    "modelo": "Mac16,12",
+    "chip": "Apple M4",
+    "nucleos": 10,
+    "memoriaRamBytes": 17179869184,
+    "gpuSistema": "Chipset Model: Apple M4\n      Metal Support: Metal 4"
+  },
+  "navegador": {
+    "versao": "160.0.8195.19",
+    "modo": "headless",
+    "rasterizador": "SwiftShader (CPU)",
+    "gl": {
+      "vendor": "WebKit",
+      "renderer": "WebKit WebGL",
+      "unmaskedVendor": "Google Inc. (Google)",
+      "unmaskedRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    }
+  },
+  "abertura": {
+    "webgl": {
+      "rotulo": "webgl",
+      "url": "/#1",
+      "n": 5,
+      "amostras": [
+        {
+          "msLoadNode": 61,
+          "msEstavelNode": 78,
+          "fcp": null,
+          "domContentLoaded": 38.19999999925494,
+          "load": 58.600000001490116,
+          "now": 85.10000000149012
+        },
+        {
+          "msLoadNode": 58,
+          "msEstavelNode": 74,
+          "fcp": null,
+          "domContentLoaded": 36,
+          "load": 56.5,
+          "now": 81.5
+        },
+        {
+          "msLoadNode": 58,
+          "msEstavelNode": 73,
+          "fcp": null,
+          "domContentLoaded": 35.100000001490116,
+          "load": 56.80000000074506,
+          "now": 80.30000000074506
+        },
+        {
+          "msLoadNode": 63,
+          "msEstavelNode": 79,
+          "fcp": 72,
+          "domContentLoaded": 41.19999999925494,
+          "load": 61.400000002235174,
+          "now": 86.60000000149012
+        },
+        {
+          "msLoadNode": 61,
+          "msEstavelNode": 78,
+          "fcp": null,
+          "domContentLoaded": 37.599999997764826,
+          "load": 59.399999998509884,
+          "now": 84.59999999776483
+        }
+      ],
+      "medianaMsEstavelNode": 78,
+      "minMsEstavelNode": 73,
+      "maxMsEstavelNode": 79,
+      "medianaFcp": 72,
+      "medianaLoad": 58.600000001490116
+    },
+    "svg": {
+      "rotulo": "svg",
+      "url": "/?grafico=svg#1",
+      "n": 5,
+      "amostras": [
+        {
+          "msLoadNode": 50,
+          "msEstavelNode": 67,
+          "fcp": null,
+          "domContentLoaded": 26.600000001490116,
+          "load": 47.600000001490116,
+          "now": 73.60000000149012
+        },
+        {
+          "msLoadNode": 51,
+          "msEstavelNode": 69,
+          "fcp": 60,
+          "domContentLoaded": 29.300000000745058,
+          "load": 49.80000000074506,
+          "now": 76.90000000223517
+        },
+        {
+          "msLoadNode": 49,
+          "msEstavelNode": 65,
+          "fcp": null,
+          "domContentLoaded": 28.699999999254942,
+          "load": 46.899999998509884,
+          "now": 72.39999999850988
+        },
+        {
+          "msLoadNode": 46,
+          "msEstavelNode": 62,
+          "fcp": null,
+          "domContentLoaded": 26.300000000745058,
+          "load": 44.30000000074506,
+          "now": 68.90000000223517
+        },
+        {
+          "msLoadNode": 47,
+          "msEstavelNode": 65,
+          "fcp": null,
+          "domContentLoaded": 25.900000002235174,
+          "load": 45.600000001490116,
+          "now": 74
+        }
+      ],
+      "medianaMsEstavelNode": 65,
+      "minMsEstavelNode": 62,
+      "maxMsEstavelNode": 69,
+      "medianaFcp": 60,
+      "medianaLoad": 46.899999998509884
+    }
+  },
+  "aquecimento": {
+    "round": "aquecimento",
+    "pontos": [
+      {
+        "id": "1",
+        "estavel": "1",
+        "geometrias": 0,
+        "texturas": 0,
+        "chamadas": 0,
+        "triangulos": 0,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4211664,
+          "JSHeapTotalSize": 7241728,
+          "Nodes": 99,
+          "Documents": 4,
+          "JSEventListeners": 34,
+          "LayoutCount": 4,
+          "RecalcStyleCount": 4
+        },
+        "posicao": 1
+      },
+      {
+        "id": "1",
+        "estavel": "1",
+        "geometrias": 0,
+        "texturas": 0,
+        "chamadas": 0,
+        "triangulos": 0,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4291064,
+          "JSHeapTotalSize": 7241728,
+          "Nodes": 99,
+          "Documents": 4,
+          "JSEventListeners": 34,
+          "LayoutCount": 4,
+          "RecalcStyleCount": 5
+        }
+      },
+      {
+        "id": "64",
+        "estavel": "64",
+        "geometrias": 0,
+        "texturas": 0,
+        "chamadas": 0,
+        "triangulos": 0,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4769196,
+          "JSHeapTotalSize": 7241728,
+          "Nodes": 667,
+          "Documents": 4,
+          "JSEventListeners": 34,
+          "LayoutCount": 8,
+          "RecalcStyleCount": 38
+        }
+      },
+      {
+        "id": "85",
+        "estavel": "85",
+        "geometrias": 1,
+        "texturas": 1,
+        "chamadas": 1,
+        "triangulos": 2,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4031672,
+          "JSHeapTotalSize": 8028160,
+          "Nodes": 638,
+          "Documents": 1,
+          "JSEventListeners": 34,
+          "LayoutCount": 14,
+          "RecalcStyleCount": 50
+        }
+      },
+      {
+        "id": "91",
+        "estavel": "91",
+        "geometrias": 1,
+        "texturas": 1,
+        "chamadas": 1,
+        "triangulos": 2,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4143120,
+          "JSHeapTotalSize": 8028160,
+          "Nodes": 691,
+          "Documents": 1,
+          "JSEventListeners": 34,
+          "LayoutCount": 18,
+          "RecalcStyleCount": 83
+        }
+      },
+      {
+        "id": "113",
+        "estavel": "113",
+        "geometrias": 1,
+        "texturas": 1,
+        "chamadas": 1,
+        "triangulos": 2,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4351580,
+          "JSHeapTotalSize": 8028160,
+          "Nodes": 791,
+          "Documents": 1,
+          "JSEventListeners": 34,
+          "LayoutCount": 22,
+          "RecalcStyleCount": 130
+        }
+      },
+      {
+        "id": "149",
+        "estavel": "149",
+        "geometrias": 1,
+        "texturas": 1,
+        "chamadas": 1,
+        "triangulos": 2,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4752904,
+          "JSHeapTotalSize": 8028160,
+          "Nodes": 840,
+          "Documents": 1,
+          "JSEventListeners": 34,
+          "LayoutCount": 28,
+          "RecalcStyleCount": 138
+        }
+      },
+      {
+        "id": "1",
+        "estavel": "1",
+        "geometrias": 1,
+        "texturas": 1,
+        "chamadas": 1,
+        "triangulos": 2,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4835424,
+          "JSHeapTotalSize": 8028160,
+          "Nodes": 874,
+          "Documents": 1,
+          "JSEventListeners": 34,
+          "LayoutCount": 30,
+          "RecalcStyleCount": 170
+        }
+      }
+    ],
+    "erros": [],
+    "repousoFinal": {
+      "id": "1",
+      "estavel": "1",
+      "geometrias": 1,
+      "texturas": 1,
+      "chamadas": 1,
+      "triangulos": 2,
+      "dpr": 1,
+      "players": 0,
+      "playersSala": 0,
+      "ouvintes": 34,
+      "ouvintesMapa": 20,
+      "animacoes": 0,
+      "heapUsado": 10000000,
+      "heapTotal": 10000000,
+      "cdp": {
+        "JSHeapUsedSize": 4848136,
+        "JSHeapTotalSize": 8028160,
+        "Nodes": 874,
+        "Documents": 1,
+        "JSEventListeners": 34,
+        "LayoutCount": 30,
+        "RecalcStyleCount": 170
+      }
+    }
+  },
+  "percursos": [
+    {
+      "rodada": 1,
+      "pontos": [
+        {
+          "id": "1",
+          "estavel": "1",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4879672,
+            "JSHeapTotalSize": 8028160,
+            "Nodes": 874,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 30,
+            "RecalcStyleCount": 170
+          }
+        },
+        {
+          "id": "64",
+          "estavel": "64",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 5189200,
+            "JSHeapTotalSize": 8028160,
+            "Nodes": 1442,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 33,
+            "RecalcStyleCount": 203
+          }
+        },
+        {
+          "id": "85",
+          "estavel": "85",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 5558340,
+            "JSHeapTotalSize": 8290304,
+            "Nodes": 1492,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 37,
+            "RecalcStyleCount": 217
+          }
+        },
+        {
+          "id": "91",
+          "estavel": "91",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 5658648,
+            "JSHeapTotalSize": 8290304,
+            "Nodes": 1545,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 40,
+            "RecalcStyleCount": 250
+          }
+        },
+        {
+          "id": "113",
+          "estavel": "113",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 5766220,
+            "JSHeapTotalSize": 8552448,
+            "Nodes": 1645,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 43,
+            "RecalcStyleCount": 297
+          }
+        },
+        {
+          "id": "149",
+          "estavel": "149",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 6042628,
+            "JSHeapTotalSize": 8814592,
+            "Nodes": 1694,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 47,
+            "RecalcStyleCount": 308
+          }
+        },
+        {
+          "id": "1",
+          "estavel": "1",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4239980,
+            "JSHeapTotalSize": 5144576,
+            "Nodes": 77,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 49,
+            "RecalcStyleCount": 340
+          }
+        }
+      ],
+      "repousoFinal": {
+        "id": "1",
+        "estavel": "1",
+        "geometrias": 1,
+        "texturas": 1,
+        "chamadas": 1,
+        "triangulos": 2,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4262296,
+          "JSHeapTotalSize": 5144576,
+          "Nodes": 77,
+          "Documents": 1,
+          "JSEventListeners": 34,
+          "LayoutCount": 49,
+          "RecalcStyleCount": 340
+        }
+      },
+      "posicaoInicial": "1"
+    },
+    {
+      "rodada": 2,
+      "pontos": [
+        {
+          "id": "1",
+          "estavel": "1",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4295380,
+            "JSHeapTotalSize": 5144576,
+            "Nodes": 77,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 49,
+            "RecalcStyleCount": 340
+          }
+        },
+        {
+          "id": "64",
+          "estavel": "64",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4603584,
+            "JSHeapTotalSize": 5406720,
+            "Nodes": 645,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 53,
+            "RecalcStyleCount": 373
+          }
+        },
+        {
+          "id": "85",
+          "estavel": "85",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4940260,
+            "JSHeapTotalSize": 5668864,
+            "Nodes": 695,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 59,
+            "RecalcStyleCount": 386
+          }
+        },
+        {
+          "id": "91",
+          "estavel": "91",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 5042844,
+            "JSHeapTotalSize": 5668864,
+            "Nodes": 748,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 63,
+            "RecalcStyleCount": 419
+          }
+        },
+        {
+          "id": "113",
+          "estavel": "113",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4396348,
+            "JSHeapTotalSize": 5144576,
+            "Nodes": 848,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 67,
+            "RecalcStyleCount": 457
+          }
+        },
+        {
+          "id": "149",
+          "estavel": "149",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4514520,
+            "JSHeapTotalSize": 5406720,
+            "Nodes": 92,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 71,
+            "RecalcStyleCount": 471
+          }
+        },
+        {
+          "id": "1",
+          "estavel": "1",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4591860,
+            "JSHeapTotalSize": 5668864,
+            "Nodes": 126,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 73,
+            "RecalcStyleCount": 503
+          }
+        }
+      ],
+      "repousoFinal": {
+        "id": "1",
+        "estavel": "1",
+        "geometrias": 1,
+        "texturas": 1,
+        "chamadas": 1,
+        "triangulos": 2,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4608116,
+          "JSHeapTotalSize": 5668864,
+          "Nodes": 126,
+          "Documents": 1,
+          "JSEventListeners": 34,
+          "LayoutCount": 73,
+          "RecalcStyleCount": 503
+        }
+      },
+      "posicaoInicial": "1"
+    },
+    {
+      "rodada": 3,
+      "pontos": [
+        {
+          "id": "1",
+          "estavel": "1",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4639820,
+            "JSHeapTotalSize": 5668864,
+            "Nodes": 126,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 73,
+            "RecalcStyleCount": 503
+          }
+        },
+        {
+          "id": "64",
+          "estavel": "64",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4956020,
+            "JSHeapTotalSize": 5931008,
+            "Nodes": 694,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 77,
+            "RecalcStyleCount": 536
+          }
+        },
+        {
+          "id": "85",
+          "estavel": "85",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4424024,
+            "JSHeapTotalSize": 5406720,
+            "Nodes": 744,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 83,
+            "RecalcStyleCount": 546
+          }
+        },
+        {
+          "id": "91",
+          "estavel": "91",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4269660,
+            "JSHeapTotalSize": 5406720,
+            "Nodes": 76,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 87,
+            "RecalcStyleCount": 579
+          }
+        },
+        {
+          "id": "113",
+          "estavel": "113",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4388188,
+            "JSHeapTotalSize": 5406720,
+            "Nodes": 176,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 91,
+            "RecalcStyleCount": 625
+          }
+        },
+        {
+          "id": "149",
+          "estavel": "149",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4758220,
+            "JSHeapTotalSize": 5668864,
+            "Nodes": 225,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 97,
+            "RecalcStyleCount": 640
+          }
+        },
+        {
+          "id": "1",
+          "estavel": "1",
+          "geometrias": 1,
+          "texturas": 1,
+          "chamadas": 1,
+          "triangulos": 2,
+          "dpr": 1,
+          "players": 0,
+          "playersSala": 0,
+          "ouvintes": 34,
+          "ouvintesMapa": 20,
+          "animacoes": 0,
+          "heapUsado": 10000000,
+          "heapTotal": 10000000,
+          "cdp": {
+            "JSHeapUsedSize": 4834488,
+            "JSHeapTotalSize": 5931008,
+            "Nodes": 259,
+            "Documents": 1,
+            "JSEventListeners": 34,
+            "LayoutCount": 99,
+            "RecalcStyleCount": 672
+          }
+        }
+      ],
+      "repousoFinal": {
+        "id": "1",
+        "estavel": "1",
+        "geometrias": 1,
+        "texturas": 1,
+        "chamadas": 1,
+        "triangulos": 2,
+        "dpr": 1,
+        "players": 0,
+        "playersSala": 0,
+        "ouvintes": 34,
+        "ouvintesMapa": 20,
+        "animacoes": 0,
+        "heapUsado": 10000000,
+        "heapTotal": 10000000,
+        "cdp": {
+          "JSHeapUsedSize": 4846628,
+          "JSHeapTotalSize": 5931008,
+          "Nodes": 259,
+          "Documents": 1,
+          "JSEventListeners": 34,
+          "LayoutCount": 99,
+          "RecalcStyleCount": 672
+        }
+      },
+      "posicaoInicial": "1"
+    }
+  ],
+  "crescimento": {
+    "geometrias": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "texturas": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "players": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ouvintes": [
+      34,
+      34,
+      34,
+      34
+    ],
+    "ouvintesMapa": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "animacoes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "heapUsadoMB": [
+      9.5,
+      9.5,
+      9.5,
+      9.5
+    ],
+    "cdpJSHeapMB": [
+      4.6,
+      4.1,
+      4.4,
+      4.6
+    ],
+    "nodes": [
+      874,
+      77,
+      126,
+      259
+    ],
+    "documents": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "estavel": {
+      "geometrias": true,
+      "texturas": true,
+      "players": true,
+      "ouvintes": true,
+      "animacoes": true,
+      "documents": true
+    }
+  },
+  "fluidez": {
+    "webgl": {
+      "resolucao": "1920x1080",
+      "dpr": 1,
+      "repouso": {
+        "fps": 60.5,
+        "quadros": 182,
+        "duracaoMs": 3008,
+        "maiorIntervaloMs": 16.8,
+        "intervalosAcima50ms": 0
+      },
+      "movimento": {
+        "fps": 14.3,
+        "quadros": 61,
+        "duracaoMs": 4262,
+        "maiorIntervaloMs": 233.3,
+        "intervalosAcima50ms": 36
+      },
+      "idFinal": "11",
+      "estavelFinal": "11"
+    },
+    "svg": {
+      "resolucao": "1920x1080",
+      "repouso": {
+        "fps": 60.7,
+        "quadros": 152,
+        "duracaoMs": 2505,
+        "maiorIntervaloMs": 16.8,
+        "intervalosAcima50ms": 0
+      },
+      "movimento": {
+        "fps": 60.1,
+        "quadros": 253,
+        "duracaoMs": 4213,
+        "maiorIntervaloMs": 16.8,
+        "intervalosAcima50ms": 0
+      }
+    }
+  },
+  "qualidadeReduzida": {
+    "deviceScaleFactor": 2,
+    "resolucao": "1366x768",
+    "inicialDpr": 1.5,
+    "inicialChamadas": 0,
+    "amostras": [
+      {
+        "id": "2",
+        "dpr": 1,
+        "chamadas": 1,
+        "triangulos": 2
+      },
+      {
+        "id": "3",
+        "dpr": 1,
+        "chamadas": 1,
+        "triangulos": 2
+      },
+      {
+        "id": "4",
+        "dpr": 1,
+        "chamadas": 1,
+        "triangulos": 2
+      },
+      {
+        "id": "5",
+        "dpr": 1,
+        "chamadas": 1,
+        "triangulos": 2
+      },
+      {
+        "id": "6",
+        "dpr": 1,
+        "chamadas": 1,
+        "triangulos": 2
+      },
+      {
+        "id": "7",
+        "dpr": 1,
+        "chamadas": 1,
+        "triangulos": 2
+      }
+    ],
+    "dprFinal": 1,
+    "reduziu": true
+  },
+  "memoria": {},
+  "bundle": {
+    "arquivos": 17,
+    "bytes": 993216,
+    "js": [
+      {
+        "arquivo": "apresentador-CDusFKCT.js",
+        "bytes": 70997
+      },
+      {
+        "arquivo": "checagem-CjBKZBRq.js",
+        "bytes": 8757
+      },
+      {
+        "arquivo": "index-Do1CkjFr.js",
+        "bytes": 509048
+      },
+      {
+        "arquivo": "midias-d_6bzZdH.js",
+        "bytes": 5705
+      },
+      {
+        "arquivo": "sincronia-DE4uq_jE.js",
+        "bytes": 95701
+      },
+      {
+        "arquivo": "youtube-DyED7UUx.js",
+        "bytes": 1583
+      }
+    ]
+  }
+}

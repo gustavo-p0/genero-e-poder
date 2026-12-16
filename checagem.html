@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102933">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Pré-verificação de mídias · Gênero e poder</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #102933; color: #faf5de; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; line-height: 1.45; }
+    #checagem { max-width: 1180px; margin: 0 auto; padding: 28px 22px 64px; }
+    header.topo { border-bottom: 1px solid rgba(159, 218, 206, .3); padding-bottom: 16px; margin-bottom: 16px; }
+    .selo { margin: 0 0 6px; font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #ed986d; }
+    h1 { margin: 0 0 8px; font: 600 clamp(28px, 4vw, 44px)/1.05 Georgia, serif; }
+    header.topo p { margin: 0 0 8px; max-width: 78ch; font-size: 14.5px; color: rgba(250, 245, 222, .86); }
+    nav a { color: #9fdace; font-size: 13px; margin-right: 14px; }
+    #origem-info { margin: 14px 0 0; padding: 10px 12px; border-radius: 8px; background: rgba(159, 218, 206, .1); border: 1px solid rgba(159, 218, 206, .3); font-size: 13px; color: #dff4ee; }
+    .grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; margin-top: 18px; }
+    @media (max-width: 900px) { .grade { grid-template-columns: 1fr; } }
+    h2 { margin: 0 0 10px; font: 600 21px/1.2 Georgia, serif; }
+    #lista { display: grid; gap: 10px; }
+    .linha { padding: 12px 14px; border: 1px solid rgba(250, 245, 222, .16); border-radius: 10px; background: rgba(11, 30, 38, .7); }
+    .linha header { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+    .midia-id { font-variant-numeric: tabular-nums; color: #ed986d; font-weight: 800; font-size: 13px; }
+    .linha h3 { margin: 0; font: 600 16px/1.25 Georgia, serif; flex: 1; }
+    .chip { padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; background: rgba(250, 245, 222, .14); white-space: nowrap; }
+    .chip[data-estado="testando"] { background: #ed986d; color: #102933; }
+    .chip[data-estado="reproduzindo"] { background: #93bfea; color: #102933; }
+    .chip[data-estado="validado"] { background: #9fdace; color: #102933; }
+    .chip[data-estado="observacao-humana"] { background: #f4e8cf; color: #102933; }
+    .chip[data-estado="falhou"] { background: #c65a3a; color: #fff; }
+    .midia-fonte { margin: 5px 0 2px; font-size: 12.5px; color: rgba(250, 245, 222, .7); }
+    .detalhe { margin: 0 0 8px; font-size: 13px; color: rgba(250, 245, 222, .88); }
+    .testar { padding: 6px 12px; border-radius: 999px; border: 1px solid #9fdace; background: rgba(159, 218, 206, .1); color: #faf5de; font: 700 12px inherit; cursor: pointer; }
+    .testar:hover { background: rgba(159, 218, 206, .24); }
+    .painel { position: sticky; top: 12px; padding: 14px; border: 1px solid rgba(159, 218, 206, .3); border-radius: 12px; background: rgba(11, 30, 38, .85); }
+    #teste-atual { font: 400 15px Georgia, serif; color: #9fdace; }
+    #palco-teste-midia { min-height: 240px; display: flex; align-items: center; justify-content: center; margin: 12px 0; border-radius: 8px; background: rgba(0, 0, 0, .25); overflow: hidden; }
+    .player-teste { position: relative; width: 100%; aspect-ratio: 16 / 9; max-height: 52vh; background: #000; }
+    .player-teste video, .player-teste iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    #relatorio { margin: 0; padding: 10px; min-height: 120px; max-height: 260px; overflow: auto; border-radius: 8px; background: #0b1e26; color: #dff4ee; font: 12px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap; }
+    #parar-teste { margin-top: 10px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(250, 245, 222, .3); background: transparent; color: #faf5de; font: 600 12px inherit; cursor: pointer; }
+    .nota { margin: 14px 0 0; font-size: 12.5px; color: rgba(250, 245, 222, .66); }
+  </style>
+</head>
+<body>
+  <main id="checagem">
+    <header class="topo">
+      <p class="selo">Pré-verificação · uso interno</p>
+      <h1>Mídias da apresentação</h1>
+      <p>Teste uma fonte por vez, na mesma origem e com o mesmo player da projeção. A página distingue arquivo local, dependência de rede, bloqueio, necessidade de gesto, reprodução observada e contingência. O que exige olho e ouvido humanos fica marcado como observação humana — não como validado.</p>
+      <nav>
+        <a href="index.html">Abrir a projeção</a>
+        <a href="apresentador.html">Abrir a mesa do apresentador</a>
+        <a href="privado/roteiro-impressao.html">Roteiro impresso</a>
+      </nav>
+      <p id="origem-info">Lendo cabeçalhos do servidor local…</p>
+    </header>
+    <div class="grade">
+      <section aria-label="Fontes de mídia">
+        <h2>Nove fontes curadas</h2>
+        <div id="lista"></div>
+        <p class="nota">Os vídeos 9, 46, 130 e 131 dependem de internet e usam o player oficial do YouTube. As quatro reportagens do Globoplay (56, 85, 91 e 112) aparecem como sínteses locais.</p>
+      </section>
+      <section class="painel" aria-label="Teste ao vivo">
+        <h2>Teste ao vivo <span id="teste-atual"></span></h2>
+        <div id="palco-teste-midia"></div>
+        <button type="button" id="parar-teste">Parar teste</button>
+        <pre id="relatorio" aria-live="polite">Escolha uma fonte à esquerda para testar.</pre>
+      </section>
+    </div>
+  </main>
+  <noscript><p style="padding:2rem">Ative o JavaScript para usar a pré-verificação.</p></noscript>
+  <script type="module" src="/src/midia/checagem.ts"></script>
+</body>
+</html>

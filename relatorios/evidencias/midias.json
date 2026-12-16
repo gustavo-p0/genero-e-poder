@@ -1,0 +1,712 @@
+{
+  "executadoEm": "2026-12-16T17:43:28.023Z",
+  "navegador": "Chromium 160.0.8195.19 headless (SwiftShader)",
+  "sistema": "darwin arm64",
+  "cabecalhosGloboplay": {
+    "56": {
+      "url": "https://globoplay.globo.com/v/11257034/",
+      "status": 200,
+      "xFrameOptions": "SAMEORIGIN",
+      "contentSecurityFrameAncestors": null
+    },
+    "85": {
+      "url": "https://globoplay.globo.com/v/11223240/",
+      "status": 200,
+      "xFrameOptions": "SAMEORIGIN",
+      "contentSecurityFrameAncestors": null
+    },
+    "91": {
+      "url": "https://globoplay.globo.com/v/12449811/",
+      "status": 200,
+      "xFrameOptions": "SAMEORIGIN",
+      "contentSecurityFrameAncestors": null
+    },
+    "112": {
+      "url": "https://globoplay.globo.com/v/7570754/",
+      "status": 200,
+      "xFrameOptions": "SAMEORIGIN",
+      "contentSecurityFrameAncestors": null
+    }
+  },
+  "locais": {},
+  "youtube": {
+    "9": {
+      "id": 9,
+      "erros": [],
+      "novasAbas": [],
+      "rede": [],
+      "meta": {
+        "src": "https://www.youtube.com/embed/nWu44AqF0iI?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=http%3A%2F%2F127.0.0.1%3A4178%2F%3Fgrafico%3Dsvg%239&aoriginsup=1&vf=6",
+        "controles": [
+          "pausar",
+          "reiniciar",
+          "silenciar",
+          "parar"
+        ],
+        "midia": "tocando",
+        "legendaTexto": "Vídeo online BBC Stories · 3:25 · inglês sem legendas em português verificadas"
+      },
+      "yt": {
+        "url": "https://www.youtube.com/embed/nWu44AqF0iI?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=ht",
+        "tituloDocumento": "Brinquedos para meninas versus brinquedos para meninos: O experimento - BBC Stories - YouTube",
+        "tempoAtual": null,
+        "tempoTotal": null,
+        "botaoLegendas": null,
+        "botaoLegendasExiste": false,
+        "legendas": null,
+        "detalhes": null
+      },
+      "mensagem": "Vídeo indisponível (YouTube 5). Demonstração jornalística em inglês. A dinâmica Ana/João é um experimento mental; não é evidência científica.",
+      "amostras": [
+        {
+          "s": 5,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 9.976215908447266,
+            "duracao": 205.081
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 10,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 14.98101699809265,
+            "duracao": 205.081
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 15,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 19.987727015258788,
+            "duracao": 205.081
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 20,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 24.992733938964843,
+            "duracao": 205.081
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 25,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 29.997205853134155,
+            "duracao": 205.081
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 30,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 35.003544963760376,
+            "duracao": 205.081
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 35,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 40.00859614686585,
+            "duracao": 205.081
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 40,
+          "midia": "erro",
+          "tempo": null,
+          "tempoAtual": null,
+          "tempoTotal": null
+        }
+      ],
+      "fim": {
+        "midia": "erro",
+        "id": "9",
+        "estavel": "9"
+      },
+      "fimYt": null,
+      "terminou": false,
+      "idDepois": "9"
+    },
+    "46": {
+      "id": 46,
+      "erros": [],
+      "novasAbas": [],
+      "rede": [],
+      "meta": {
+        "src": "https://www.youtube.com/embed/e88IJJv7PLQ?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=http%3A%2F%2F127.0.0.1%3A4178%2F%3Fgrafico%3Dsvg%2346&aoriginsup=1&vf=6",
+        "controles": [
+          "pausar",
+          "reiniciar",
+          "silenciar",
+          "parar"
+        ],
+        "midia": "tocando",
+        "legendaTexto": "Vídeo online Universal Pictures Brasil · 2:24 · áudio a conferir legendas em português observadas no trecho inicial"
+      },
+      "yt": {
+        "url": "https://www.youtube.com/embed/e88IJJv7PLQ?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=ht",
+        "tituloDocumento": "As Sufragistas - Trailer Oficial - YouTube",
+        "tempoAtual": null,
+        "tempoTotal": null,
+        "botaoLegendas": null,
+        "botaoLegendasExiste": false,
+        "legendas": null,
+        "detalhes": null
+      },
+      "mensagem": "Vídeo indisponível (YouTube 5). Dramatização de 2015. Não é um registro da época; observe o ponto de vista e contraponha obediência e protesto.",
+      "amostras": [
+        {
+          "s": 5,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 10.15988100190735,
+            "duracao": 144.001
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 10,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 15.164097019073486,
+            "duracao": 144.001
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 15,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 20.168005036239624,
+            "duracao": 144.001
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 20,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 25.178624022888183,
+            "duracao": 144.001
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 25,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 30.181749144958495,
+            "duracao": 144.001
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 30,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 35.1856449961853,
+            "duracao": 144.001
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 35,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 40.19558098283386,
+            "duracao": 144.001
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 40,
+          "midia": "erro",
+          "tempo": null,
+          "tempoAtual": null,
+          "tempoTotal": null
+        }
+      ],
+      "fim": {
+        "midia": "erro",
+        "id": "46",
+        "estavel": "46"
+      },
+      "fimYt": null,
+      "terminou": false,
+      "idDepois": "46",
+      "falha": "TimeoutError: page.waitForSelector: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.midia-quadro iframe') to be visible\u001b[22m\n"
+    },
+    "130": {
+      "id": 130,
+      "erros": [],
+      "novasAbas": [],
+      "rede": [],
+      "meta": {
+        "src": "https://www.youtube.com/embed/qFkk2JIxUS8?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=http%3A%2F%2F127.0.0.1%3A4178%2F%3Fgrafico%3Dsvg%23130&aoriginsup=1&vf=6",
+        "controles": [
+          "pausar",
+          "reiniciar",
+          "silenciar",
+          "parar"
+        ],
+        "midia": "tocando",
+        "legendaTexto": "Shorts Lu Monteiro · 1:00 · português"
+      },
+      "yt": {
+        "url": "https://www.youtube.com/embed/qFkk2JIxUS8?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=ht",
+        "tituloDocumento": "Tenha orgulho de ser dona de casa !!! #shots #donadecasa #faxina #limpeza #rotinadodia - YouTube",
+        "tempoAtual": null,
+        "tempoTotal": null,
+        "botaoLegendas": null,
+        "botaoLegendasExiste": false,
+        "legendas": null,
+        "detalhes": null
+      },
+      "amostras": [
+        {
+          "s": 5,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 9.776513049591065,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 10,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 14.781244994277953,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 15,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 19.78670691798401,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 20,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 24.791139080108643,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 25,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 29.797356994277955,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 30,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 34.803334104904174,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 35,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 39.80714111253357,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 40,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 44.8113229332428,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 45,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 49.8214979923706,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 50,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 54.829604196456906,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 55,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 0,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 60,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 4.93336402861023,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 65,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 9.939808828338624,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 70,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 14.945632177383423,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 75,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 19.950122956130983,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 80,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 24.955724994277954,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 85,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 29.960346938964843,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 90,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 34.96642791607666,
+            "duracao": 59.841
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        }
+      ],
+      "fim": {
+        "midia": "tocando",
+        "id": "130",
+        "estavel": "130"
+      },
+      "fimYt": {
+        "url": "https://www.youtube.com/embed/qFkk2JIxUS8?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=ht",
+        "tituloDocumento": "Tenha orgulho de ser dona de casa !!! #shots #donadecasa #faxina #limpeza #rotinadodia - YouTube",
+        "tempoAtual": null,
+        "tempoTotal": null,
+        "botaoLegendas": null,
+        "botaoLegendasExiste": false,
+        "legendas": null,
+        "detalhes": null
+      },
+      "terminou": false,
+      "idDepois": "130"
+    },
+    "131": {
+      "id": 131,
+      "erros": [],
+      "novasAbas": [],
+      "rede": [],
+      "meta": {
+        "src": "https://www.youtube.com/embed/IZkMBtqfe7o?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=http%3A%2F%2F127.0.0.1%3A4178%2F%3Fgrafico%3Dsvg%23131&aoriginsup=1&vf=6",
+        "controles": [
+          "pausar",
+          "reiniciar",
+          "silenciar",
+          "parar"
+        ],
+        "midia": "tocando",
+        "legendaTexto": "Shorts Jailine Nunes · 0:49 · português"
+      },
+      "yt": {
+        "url": "https://www.youtube.com/embed/IZkMBtqfe7o?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=ht",
+        "tituloDocumento": "O que você acha sobre a mulher que depende financeiramente do marido?👀 #limpeza #rotina #donadecasa - YouTube",
+        "tempoAtual": null,
+        "tempoTotal": null,
+        "botaoLegendas": null,
+        "botaoLegendasExiste": false,
+        "legendas": null,
+        "detalhes": null
+      },
+      "amostras": [
+        {
+          "s": 5,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 9.806115110626221,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 10,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 14.812265190734863,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 15,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 19.817664897003173,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 20,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 24.8226920705719,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 25,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 29.826388891281127,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 30,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 34.83563002288818,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 35,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 39.86638199046326,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 40,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 44.871253173568725,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 45,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 0.9145590572204589,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 50,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 5.9196160019073485,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 55,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 10.924586185012817,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 60,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 15.928688891281128,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 65,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 20.933662146865846,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 70,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 25.940127979019167,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 75,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 30.945353089645387,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        },
+        {
+          "s": 80,
+          "midia": "tocando",
+          "tempo": {
+            "tempo": 35.95020886839294,
+            "duracao": 48.901
+          },
+          "tempoAtual": null,
+          "tempoTotal": null
+        }
+      ],
+      "fim": {
+        "midia": "tocando",
+        "id": "131",
+        "estavel": "131"
+      },
+      "fimYt": {
+        "url": "https://www.youtube.com/embed/IZkMBtqfe7o?origin=http%3A%2F%2F127.0.0.1%3A4178&rel=0&playsinline=1&hl=pt-BR&modestbranding=1&enablejsapi=1&widgetid=1&forigin=ht",
+        "tituloDocumento": "O que você acha sobre a mulher que depende financeiramente do marido?👀 #limpeza #rotina #donadecasa - YouTube",
+        "tempoAtual": null,
+        "tempoTotal": null,
+        "botaoLegendas": null,
+        "botaoLegendasExiste": false,
+        "legendas": null,
+        "detalhes": null
+      },
+      "terminou": false,
+      "idDepois": "131",
+      "abandono": {
+        "antes": {
+          "tempo": null,
+          "midia": "tocando"
+        },
+        "depois": {
+          "id": "132",
+          "estavel": "132",
+          "midia": "nenhuma",
+          "elementosMidia": 0,
+          "controles": 0
+        },
+        "idDepois": "132"
+      }
+    }
+  },
+  "observacoes": []
+}

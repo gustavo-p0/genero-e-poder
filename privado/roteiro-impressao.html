@@ -1,0 +1,2229 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Roteiro impresso privado · Gênero e poder</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3efe2; color: #16262b; font-family: Georgia, 'Times New Roman', serif; line-height: 1.42; }
+    .folha { max-width: 960px; margin: 0 auto; padding: 32px 28px 64px; }
+    .capa { border-bottom: 3px solid #16262b; padding-bottom: 20px; margin-bottom: 12px; }
+    .selo { font: 700 11px/1.3 Helvetica, Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #a34a1e; margin: 0 0 8px; }
+    .capa h1 { font-size: 40px; line-height: 1; margin: 0 0 8px; font-weight: 600; }
+    .capa p { margin: 0 0 6px; font-size: 15px; }
+    .capa .aviso { margin-top: 14px; padding: 10px 12px; border-left: 4px solid #a34a1e; background: #fbf4e6; font-size: 14px; }
+    .botoes { margin: 14px 0 0; display: flex; gap: 8px; flex-wrap: wrap; }
+    .botoes button, .botoes a { font: 700 12px Helvetica, Arial, sans-serif; padding: 8px 12px; border-radius: 999px; border: 1px solid #16262b; background: #16262b; color: #fff; cursor: pointer; text-decoration: none; }
+    .botoes a { background: transparent; color: #16262b; }
+    .capitulo { margin-top: 34px; }
+    .capitulo > h2 { font-size: 24px; line-height: 1.1; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid #16262b; }
+    .capitulo > h2 small { display: block; margin-top: 4px; font: 600 12px Helvetica, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #556; }
+    .tela { padding: 12px 14px 14px; margin: 0 0 12px; background: #fffdf7; border: 1px solid #d8d2c2; border-radius: 6px; break-inside: avoid; }
+    .tela header { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; margin-bottom: 4px; font: 700 11px/1.3 Helvetica, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #a34a1e; }
+    .tela .responsavel { color: #667; font-weight: 600; }
+    .tela h3 { margin: 0 0 2px; font-size: 22px; line-height: 1.12; }
+    .tela .sub { margin: 0 0 6px; font-size: 15px; color: #334; }
+    dl { display: grid; grid-template-columns: 112px 1fr; gap: 3px 12px; margin: 8px 0 0; font-size: 14.5px; }
+    dt { font: 700 10.5px/1.6 Helvetica, Arial, sans-serif; letter-spacing: .09em; text-transform: uppercase; color: #556; padding-top: 2px; }
+    dd { margin: 0; }
+    dd.notas { background: #eef5f2; border-left: 3px solid #2f7d6d; padding: 4px 8px; }
+    .sem-video { margin: 8px 0 0; padding: 7px 9px; font-size: 13.5px; background: #fbf1e3; border-left: 3px solid #a34a1e; }
+    .sem-video em { font-style: italic; color: #5a4632; }
+    .rodape { margin-top: 32px; padding-top: 12px; border-top: 1px solid #bbb; font-size: 13px; color: #556; }
+    @media print {
+      body { background: #fff; }
+      .folha { max-width: none; padding: 0; }
+      .botoes { display: none; }
+      .capitulo { break-before: page; }
+      .tela { background: #fff; border-color: #bbb; }
+      a { color: inherit; }
+    }
+    @media (max-width: 640px) {
+      dl { grid-template-columns: 1fr; }
+      .tela header { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="folha">
+    <header class="capa">
+      <p class="selo">Roteiro privado de contingência · não projetar</p>
+      <h1>Gênero e poder — roteiro impresso</h1>
+      <p>Pergunta norteadora: <strong>Como a diferença se transforma em desigualdade?</strong></p>
+      <p>Cinco seções por integrante, com ID, fala, notas privadas, ponte e alternativa sem vídeo. Gerado a partir de <code>conteudo/palco.json</code>, <code>conteudo/falas.json</code>, <code>conteudo/quadros.json</code> e <code>conteudo/midias.json</code>.</p>
+      <p class="aviso"><strong>Uso:</strong> tela única, espelhamento ou janela do apresentador bloqueada. As notas privadas nunca integram a projeção. Se o vídeo não reproduzir, leia a síntese da alternativa e siga o avanço manual: nada toca ou avança sozinho.</p>
+      <div class="botoes">
+        <button type="button" id="imprimir">Imprimir / salvar PDF</button>
+        <a href="../index.html">Abrir a projeção</a>
+      </div>
+    </header>
+    <section class="capitulo">
+      <h2>Integrante 1 <small>· A invenção do natural · telas 001–020 (20)</small></h2>
+      <article class="tela" id="tela-1">
+    <header>
+      <span class="id">001</span>
+      <span class="responsavel">Integrante 1 · Duas fitas · passo 1</span>
+    </header>
+    <h3>Gênero e poder</h3>
+    <p class="sub">Como a diferença se transforma em desigualdade?</p>
+    <dl>
+      <dt>Fala</dt><dd>Como a diferença se transforma em desigualdade? Comecem com uma situação que a turma reconhece.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Abram com a pergunta. Deixem a turma observar as duas fitas antes de mencionar as cores.</dd>
+      <dt>Ponte</dt><dd>Antes mesmo de nascer…</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-153">
+    <header>
+      <span class="id">002</span>
+      <span class="responsavel">Integrante 1 · Percurso narrativo · passo 1</span>
+    </header>
+    <h3>Ementa</h3>
+    <p class="sub">Como a diferença se transforma em desigualdade?</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresente os cinco capítulos como etapas de uma mesma investigação: aprender, hierarquizar, conquistar, investigar e transformar.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Mostre como a aprendizagem dos papéis sociais se converte em hierarquia, como a desigualdade é contestada e como os direitos se relacionam com a autonomia.</dd>
+      <dt>Ponte</dt><dd>Antes mesmo de nascer…</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-2">
+    <header>
+      <span class="id">003</span>
+      <span class="responsavel">Integrante 1 · Duas fitas · passo 2</span>
+    </header>
+    <h3>Antes mesmo de nascer…</h3>
+    <p class="sub">O quarto já tem uma cor. As roupas já têm um estilo. Quem fez as primeiras escolhas dessa criança?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam que imaginem uma família preparando o quarto de um bebê. O que ela já escolheu?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam que imaginem uma família preparando o quarto de um bebê. O que ela já escolheu?</dd>
+      <dt>Ponte</dt><dd>Uma festa. Duas cores.</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-3">
+    <header>
+      <span class="id">004</span>
+      <span class="responsavel">Integrante 1 · Duas fitas · passo 3</span>
+    </header>
+    <h3>Uma festa. Duas cores.</h3>
+    <p class="sub">No chá de revelação, basta cortar o bolo para que a família comece a imaginar o futuro do bebê.</p>
+    <dl>
+      <dt>Fala</dt><dd>Mostrem duas fitas e revelem uma delas. Sem vídeo, a turma consegue prever a reação dos convidados?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Mostrem duas fitas e revelem uma delas. Sem vídeo, a turma consegue prever a reação dos convidados?</dd>
+      <dt>Ponte</dt><dd>O que estamos revelando?</dd>
+    </dl>
+    <aside class="sem-video"><strong>Imagem de arquivo (Uma festa, duas cores):</strong> Um bolo de chá de revelação de gênero. A imagem mostra a expectativa social, não uma consequência natural. <em>Flickr / Wikimedia Commons · Mack Male · CC BY-SA 2.0</em></aside>
+  </article>
+<article class="tela" id="tela-4">
+    <header>
+      <span class="id">005</span>
+      <span class="responsavel">Integrante 1 · Duas fitas · passo 4</span>
+    </header>
+    <h3>O que estamos revelando?</h3>
+    <p class="sub">A cor anuncia o sexo atribuído ao bebê. De onde vêm as ideias sobre o que ele vai gostar de fazer?</p>
+    <dl>
+      <dt>Fala</dt><dd>Separem a informação sobre o bebê das expectativas que os adultos acrescentam.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Separem a informação sobre o bebê das expectativas que os adultos acrescentam.</dd>
+      <dt>Ponte</dt><dd>Rosa ou azul?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-5">
+    <header>
+      <span class="id">006</span>
+      <span class="responsavel">Integrante 1 · Duas fitas · passo 5</span>
+    </header>
+    <h3>Rosa ou azul?</h3>
+    <p class="sub">Troque as cores de lugar. Muda alguma coisa na criança ou só na maneira como olhamos para ela?</p>
+    <dl>
+      <dt>Fala</dt><dd>Troquem as cores de lugar. O que mudou no bebê?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Troquem as cores de lugar. O que mudou no bebê?</dd>
+      <dt>Ponte</dt><dd>Boneca ou carrinho?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-6">
+    <header>
+      <span class="id">007</span>
+      <span class="responsavel">Integrante 1 · Duas fitas · passo 6</span>
+    </header>
+    <h3>Boneca ou carrinho?</h3>
+    <p class="sub">Com uma boneca, dá para ensaiar o cuidado. Com um carrinho, explorar velocidade e direção. Quem recebe os dois?</p>
+    <dl>
+      <dt>Fala</dt><dd>Um brinquedo permite praticar cuidado. Outro convida a explorar movimento. Quem recebe cada convite?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Um brinquedo permite praticar cuidado. Outro convida a explorar movimento. Quem recebe cada convite?</dd>
+      <dt>Ponte</dt><dd>Delicadeza ou coragem?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-7">
+    <header>
+      <span class="id">008</span>
+      <span class="responsavel">Integrante 1 · Duas fitas · passo 7</span>
+    </header>
+    <h3>Delicadeza ou coragem?</h3>
+    <p class="sub">Uma criança pode consolar um amigo e subir na árvore mais alta do quintal. Por que escolher uma só qualidade?</p>
+    <dl>
+      <dt>Fala</dt><dd>Perguntem por que uma criança precisaria escolher entre essas qualidades.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Perguntem por que uma criança precisaria escolher entre essas qualidades.</dd>
+      <dt>Ponte</dt><dd>Quem ensinou essa associação?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-8">
+    <header>
+      <span class="id">009</span>
+      <span class="responsavel">Integrante 1 · Duas fitas · passo 8</span>
+    </header>
+    <h3>Quem ensinou essa associação?</h3>
+    <p class="sub">Pense no primeiro presente que você ganhou. Que tipo de brincadeira alguém imaginou para você?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam uma lembrança concreta de infância. Se ninguém responder, retomem a escolha do presente.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam uma lembrança concreta de infância. Se ninguém responder, retomem a escolha do presente.</dd>
+      <dt>Ponte</dt><dd>A mesma criança, outro nome</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-9">
+    <header>
+      <span class="id">010</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 1</span>
+    </header>
+    <h3>A mesma criança, outro nome</h3>
+    <p class="sub">Apresentamos um bebê como Ana e depois como João. Você escolheria o mesmo brinquedo nos dois casos?</p>
+    <dl>
+      <dt>Fala</dt><dd>Experimento mental. Apresentem um bebê como Ana, depois como João. O presente mudaria? Não tratem respostas como pesquisa.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Experimento mental. Apresentem um bebê como Ana, depois como João. O presente mudaria? Não tratem respostas como pesquisa.</dd>
+      <dt>Ponte</dt><dd>Natureza e cultura</dd>
+    </dl>
+    <aside class="sem-video"><strong>Se o vídeo não reproduzir (Girl toys vs boy toys: The experiment):</strong> Demonstração jornalística em inglês. A dinâmica Ana/João é um experimento mental; não é evidência científica. <em>BBC Stories · inglês · sem legendas em português verificadas · depende de internet; o player oficial do YouTube é a única via testada.</em></aside>
+  </article>
+<article class="tela" id="tela-10">
+    <header>
+      <span class="id">011</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 2</span>
+    </header>
+    <h3>Natureza e cultura</h3>
+    <p class="sub">O corpo tem características próprias. O significado que damos a elas muda entre sociedades e épocas.</p>
+    <dl>
+      <dt>Fala</dt><dd>O corpo existe. As expectativas sobre como alguém deve agir dependem também do contexto.</dd>
+      <dt>Notas privadas</dt><dd class="notas">O corpo existe. As expectativas sobre como alguém deve agir dependem também do contexto.</dd>
+      <dt>Ponte</dt><dd>Sexo</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-11">
+    <header>
+      <span class="id">012</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 3</span>
+    </header>
+    <h3>Sexo</h3>
+    <p class="sub">Anatomia e hormônios são características biológicas. O que dizem sobre a capacidade de liderar uma equipe?</p>
+    <dl>
+      <dt>Fala</dt><dd>Citem anatomia e hormônios. Perguntem o que esses traços dizem sobre a capacidade de dirigir uma empresa.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Citem anatomia e hormônios. Perguntem o que esses traços dizem sobre a capacidade de dirigir uma empresa.</dd>
+      <dt>Ponte</dt><dd>Gênero</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-12">
+    <header>
+      <span class="id">013</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 4</span>
+    </header>
+    <h3>Gênero</h3>
+    <p class="sub">As expectativas sobre ser mulher ou homem organizam relações sociais, da divisão de tarefas ao direito de decidir.</p>
+    <dl>
+      <dt>Fala</dt><dd>Expliquem como uma sociedade atribui sentidos às diferenças percebidas e distribui responsabilidades.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Expliquem como uma sociedade atribui sentidos às diferenças percebidas e distribui responsabilidades.</dd>
+      <dt>Ponte</dt><dd>Socialização</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-13">
+    <header>
+      <span class="id">014</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 5</span>
+    </header>
+    <h3>Socialização</h3>
+    <p class="sub">Aprendemos a conviver observando os outros. Um elogio, uma risada ou uma bronca também ensinam como agir.</p>
+    <dl>
+      <dt>Fala</dt><dd>Uma criança aprende pelo exemplo e também pela reação que recebe ao agir.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Uma criança aprende pelo exemplo e também pela reação que recebe ao agir.</dd>
+      <dt>Ponte</dt><dd>Família, escola, mídia e religião</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-14">
+    <header>
+      <span class="id">015</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 6</span>
+    </header>
+    <h3>Família, escola, mídia e religião</h3>
+    <p class="sub">Em casa, um menino ouve que é carinhoso por cuidar do irmão. No recreio, podem rir dele pela mesma razão.</p>
+    <dl>
+      <dt>Fala</dt><dd>Escolham dois ambientes. O mesmo comportamento pode receber elogio em um e censura no outro.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Escolham dois ambientes. O mesmo comportamento pode receber elogio em um e censura no outro.</dd>
+      <dt>Ponte</dt><dd>Naturalização</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-15">
+    <header>
+      <span class="id">016</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 7</span>
+    </header>
+    <h3>Naturalização</h3>
+    <p class="sub">Uma menina cuida dos irmãos todos os dias. Quando ganha prática, alguém comenta: “Ela nasceu com esse jeito”.</p>
+    <dl>
+      <dt>Fala</dt><dd>Uma menina cuida dos irmãos, ganha prática e passa a ser considerada naturalmente habilidosa.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Uma menina cuida dos irmãos, ganha prática e passa a ser considerada naturalmente habilidosa.</dd>
+      <dt>Ponte</dt><dd>Quando o aprendido parece natural</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-16">
+    <header>
+      <span class="id">017</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 8</span>
+    </header>
+    <h3>Quando o aprendido parece natural</h3>
+    <p class="sub">Oportunidade → repetição → habilidade. Se chamamos o resultado de dom, onde foi parar a história de quem aprendeu?</p>
+    <dl>
+      <dt>Fala</dt><dd>Reconstruam a sequência. Oportunidade, repetição, habilidade. O que desaparece quando se fala em dom?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Reconstruam a sequência. Oportunidade, repetição, habilidade. O que desaparece quando se fala em dom?</dd>
+      <dt>Ponte</dt><dd>Simone de Beauvoir</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-17">
+    <header>
+      <span class="id">018</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 9</span>
+    </header>
+    <h3>Simone de Beauvoir</h3>
+    <p class="sub">Em O segundo sexo, publicado em 1949, a filósofa investiga como uma sociedade forma a experiência de ser mulher.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem O segundo sexo e a pergunta sobre como se constitui a experiência social de ser mulher.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem O segundo sexo e a pergunta sobre como se constitui a experiência social de ser mulher.</dd>
+      <dt>Ponte</dt><dd>Como se aprende a ser mulher?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-18">
+    <header>
+      <span class="id">019</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 10</span>
+    </header>
+    <h3>Como se aprende a ser mulher?</h3>
+    <p class="sub">Na leitura de Beauvoir, tornar-se mulher envolve uma história de aprendizado. Quando o cuidado vira obrigação?</p>
+    <dl>
+      <dt>Fala</dt><dd>Leiam a frase de Beauvoir e retomem a menina que aprendeu a cuidar. Como essa prática se tornou uma obrigação?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Esta é uma paráfrase. Retomem a menina que aprendeu a cuidar. Como a prática se tornou obrigação?</dd>
+      <dt>Ponte</dt><dd>Quando a expectativa vira regra?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-19">
+    <header>
+      <span class="id">020</span>
+      <span class="responsavel">Integrante 1 · Aprendizado · passo 11</span>
+    </header>
+    <h3>Quando a expectativa vira regra?</h3>
+    <p class="sub">Uma coisa é gostar de cuidar. Outra é ouvir que esse é o seu lugar. Quem tem autoridade para fazer essa escolha?</p>
+    <dl>
+      <dt>Fala</dt><dd>Entreguem ao segundo integrante a questão de quem tem autoridade para definir o lugar de cada pessoa.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Entreguem ao segundo integrante a questão de quem tem autoridade para definir o lugar de cada pessoa.</dd>
+      <dt>Ponte</dt><dd>Passar ao integrante 2: Quem pode ocupar o espaço público?</dd>
+    </dl>
+    
+  </article>
+    </section>
+<section class="capitulo">
+      <h2>Integrante 2 <small>· A construção da subordinação · telas 021–040 (20)</small></h2>
+      <article class="tela" id="tela-20">
+    <header>
+      <span class="id">021</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 1</span>
+    </header>
+    <h3>Quem pode ocupar o espaço público?</h3>
+    <p class="sub">Imagine uma cidade onde quem prepara a comida da assembleia não pode entrar nela. Quem escreve as leis?</p>
+    <dl>
+      <dt>Fala</dt><dd>Imaginem uma cidade onde quem organiza a casa fica de fora da assembleia. Quem faz as leis?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Imaginem uma cidade onde quem organiza a casa fica de fora da assembleia. Quem faz as leis?</dd>
+      <dt>Ponte</dt><dd>Espaço público</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-21">
+    <header>
+      <span class="id">022</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 2</span>
+    </header>
+    <h3>Espaço público</h3>
+    <p class="sub">Na praça e no governo, a palavra de quem participa pode virar uma regra que todos terão de cumprir.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem um modelo histórico de distribuição de autoridade. Ressaltem que ele variou conforme época e sociedade.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem um modelo histórico de distribuição de autoridade. Ressaltem que ele variou conforme época e sociedade.</dd>
+      <dt>Ponte</dt><dd>Espaço privado</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-22">
+    <header>
+      <span class="id">023</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 3</span>
+    </header>
+    <h3>Espaço privado</h3>
+    <p class="sub">A alimentação e o cuidado em casa sustentam a vida de quem sai para trabalhar, estudar e governar.</p>
+    <dl>
+      <dt>Fala</dt><dd>Quem alimenta e cuida de quem vai à assembleia? Muitas mulheres também trabalharam fora de casa.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Quem alimenta e cuida de quem vai à assembleia? Muitas mulheres também trabalharam fora de casa.</dd>
+      <dt>Ponte</dt><dd>Funções diferentes. Mesmo reconhecimento?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-23">
+    <header>
+      <span class="id">024</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 4</span>
+    </header>
+    <h3>Funções diferentes. Mesmo reconhecimento?</h3>
+    <p class="sub">Se a assembleia depende do trabalho feito em casa, por que só um desses espaços dá direito a decidir?</p>
+    <dl>
+      <dt>Fala</dt><dd>Comparem quem sustenta a rotina com quem recebe crédito público pelas decisões.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Comparem quem sustenta a rotina com quem recebe crédito público pelas decisões.</dd>
+      <dt>Ponte</dt><dd>França, 1789</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-24">
+    <header>
+      <span class="id">025</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 5</span>
+    </header>
+    <h3>França, 1789</h3>
+    <p class="sub">A Declaração dos Direitos do Homem e do Cidadão apresentou a liberdade e a igualdade como direitos universais.</p>
+    <dl>
+      <dt>Fala</dt><dd>Situem a Revolução Francesa e a Declaração dos Direitos do Homem e do Cidadão.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Situem a Revolução Francesa e a Declaração dos Direitos do Homem e do Cidadão.</dd>
+      <dt>Ponte</dt><dd>Liberdade · Igualdade · Fraternidade</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-25">
+    <header>
+      <span class="id">026</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 6</span>
+    </header>
+    <h3>Liberdade · Igualdade · Fraternidade</h3>
+    <p class="sub">O lema que passou a simbolizar a Revolução Francesa condensava uma promessa. Quem poderia cobrá-la?</p>
+    <dl>
+      <dt>Fala</dt><dd>Usem o lema como síntese dos ideais revolucionários. Evitem apresentá-lo como citação da Declaração.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Usem o lema como síntese dos ideais revolucionários. Evitem apresentá-lo como citação da Declaração.</dd>
+      <dt>Ponte</dt><dd>Igualdade para quem?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-26">
+    <header>
+      <span class="id">027</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 7</span>
+    </header>
+    <h3>Igualdade para quem?</h3>
+    <p class="sub">As mulheres estavam sujeitas às leis da Revolução, mas ficaram de fora da cidadania política plena.</p>
+    <dl>
+      <dt>Fala</dt><dd>Confrontem a promessa universal com a exclusão das mulheres da cidadania política plena.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Confrontem a promessa universal com a exclusão das mulheres da cidadania política plena.</dd>
+      <dt>Ponte</dt><dd>Olympe de Gouges</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-27">
+    <header>
+      <span class="id">028</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 8</span>
+    </header>
+    <h3>Olympe de Gouges</h3>
+    <p class="sub">A escritora francesa respondeu à exclusão com um gesto preciso: reescreveu a declaração e mudou o sujeito dos direitos.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem a autora que respondeu à linguagem universal dos direitos reescrevendo a declaração.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem a autora que respondeu à linguagem universal dos direitos reescrevendo a declaração.</dd>
+      <dt>Ponte</dt><dd>Direitos da Mulher e da Cidadã</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-28">
+    <header>
+      <span class="id">029</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 9</span>
+    </header>
+    <h3>Direitos da Mulher e da Cidadã</h3>
+    <p class="sub">Em 1791, Olympe nomeou a cidadã no título e reivindicou para as mulheres uma voz na elaboração das leis.</p>
+    <dl>
+      <dt>Fala</dt><dd>Compare os títulos dos documentos. Que sujeito político aparece explicitamente no segundo?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Compare os títulos dos documentos. Que sujeito político aparece explicitamente no segundo?</dd>
+      <dt>Ponte</dt><dd>A execução de Olympe</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-29">
+    <header>
+      <span class="id">030</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 10</span>
+    </header>
+    <h3>A execução de Olympe</h3>
+    <p class="sub">Olympe morreu na guilhotina em 1793, durante o Terror. Seus conflitos políticos iam além da defesa dos direitos das mulheres.</p>
+    <dl>
+      <dt>Fala</dt><dd>Situem a morte nas disputas do Terror revolucionário. Evitem atribuir a execução apenas à defesa das mulheres.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Situem a morte nas disputas do Terror revolucionário. Evitem atribuir a execução apenas à defesa das mulheres.</dd>
+      <dt>Ponte</dt><dd>Quem define os direitos?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-30">
+    <header>
+      <span class="id">031</span>
+      <span class="responsavel">Integrante 2 · A assembleia · passo 11</span>
+    </header>
+    <h3>Quem define os direitos?</h3>
+    <p class="sub">A mesma pessoa pode ter a obrigação de cumprir uma lei e ser impedida de participar da sua criação.</p>
+    <dl>
+      <dt>Fala</dt><dd>Retomem a assembleia. Uma pessoa pode estar sujeita às regras sem ter voz em sua criação.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Retomem a assembleia. Uma pessoa pode estar sujeita às regras sem ter voz em sua criação.</dd>
+      <dt>Ponte</dt><dd>Gênero e poder</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-31">
+    <header>
+      <span class="id">032</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 1</span>
+    </header>
+    <h3>Gênero e poder</h3>
+    <p class="sub">Costa, Silvera e Madeira investigam como se constrói a subordinação feminina e como a resistência pode transformar essas relações.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem o problema do artigo obrigatório. Como se constrói e como se desfaz a subordinação feminina? Conferir a passagem no original.</dd>
+      <dt>Notas privadas</dt><dd class="notas">As autoras relacionam gênero e poder. A subordinação tem história e admite resistência individual e coletiva. Perguntem como alterar uma regra que parecia natural. Ver pp. 222–224 e 236–238.</dd>
+      <dt>Ponte</dt><dd>Joan Scott</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-32">
+    <header>
+      <span class="id">033</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 2</span>
+    </header>
+    <h3>Joan Scott</h3>
+    <p class="sub">Para a historiadora, o gênero ajuda a dar significado às relações de poder. Quem parece ter autoridade para falar em público?</p>
+    <dl>
+      <dt>Fala</dt><dd>Perguntem como diferenças percebidas entre os sexos dão significado às relações de poder. Apliquem à cidadania.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Perguntem como diferenças percebidas entre os sexos dão significado às relações de poder. Apliquem à cidadania.</dd>
+      <dt>Ponte</dt><dd>Diferença</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-33">
+    <header>
+      <span class="id">034</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 3</span>
+    </header>
+    <h3>Diferença</h3>
+    <p class="sub">Uma pessoa organiza a casa. Outra vende o que a família produz. A divisão das tarefas, por si só, não diz quem manda.</p>
+    <dl>
+      <dt>Fala</dt><dd>Duas pessoas realizam tarefas distintas. Ainda não sabemos quem manda.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Duas pessoas realizam tarefas distintas. Ainda não sabemos quem manda.</dd>
+      <dt>Ponte</dt><dd>Hierarquia</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-34">
+    <header>
+      <span class="id">035</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 4</span>
+    </header>
+    <h3>Hierarquia</h3>
+    <p class="sub">Agora, só quem vende pode decidir como gastar o dinheiro. Uma das tarefas passou a valer mais do que a outra.</p>
+    <dl>
+      <dt>Fala</dt><dd>Agora apenas uma tarefa dá direito a decidir o uso do dinheiro. Qual passou a valer mais?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Agora apenas uma tarefa dá direito a decidir o uso do dinheiro. Qual passou a valer mais?</dd>
+      <dt>Ponte</dt><dd>Subordinação</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-35">
+    <header>
+      <span class="id">036</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 5</span>
+    </header>
+    <h3>Subordinação</h3>
+    <p class="sub">Quem ajudou a produzir a renda precisa pedir autorização para usá-la. A diferença virou dependência.</p>
+    <dl>
+      <dt>Fala</dt><dd>Quem precisa pedir autorização para usar aquilo que ajudou a produzir? A hierarquia depende de regras concretas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Quem precisa pedir autorização para usar aquilo que ajudou a produzir? A hierarquia depende de regras concretas.</dd>
+      <dt>Ponte</dt><dd>Patriarcado</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-36">
+    <header>
+      <span class="id">037</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 6</span>
+    </header>
+    <h3>Patriarcado</h3>
+    <p class="sub">Quando leis, costumes e instituições concentram a autoridade nas mãos dos homens, essa vantagem pode atravessar gerações.</p>
+    <dl>
+      <dt>Fala</dt><dd>Expliquem o padrão de concentração de autoridade masculina em instituições. Evitem generalizá-lo a cada família.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Expliquem o padrão de concentração de autoridade masculina em instituições. Evitem generalizá-lo a cada família.</dd>
+      <dt>Ponte</dt><dd>Quem estabelece as regras?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-37">
+    <header>
+      <span class="id">038</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 7</span>
+    </header>
+    <h3>Quem estabelece as regras?</h3>
+    <p class="sub">Voltemos à assembleia. Quem podia propor uma lei, votar contra ela ou exigir que fosse revista?</p>
+    <dl>
+      <dt>Fala</dt><dd>Identifiquem os autores das leis e quem podia participar da decisão.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Identifiquem os autores das leis e quem podia participar da decisão.</dd>
+      <dt>Ponte</dt><dd>Quem se beneficia delas?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-38">
+    <header>
+      <span class="id">039</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 8</span>
+    </header>
+    <h3>Quem se beneficia delas?</h3>
+    <p class="sub">Uma regra pode dar vantagens a alguém que nunca participou da sua criação. Quem ganha poder com a sua permanência?</p>
+    <dl>
+      <dt>Fala</dt><dd>Distingam vantagem institucional de intenção individual. Uma regra pode favorecer alguém que nunca a escreveu.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Distingam vantagem institucional de intenção individual. Uma regra pode favorecer alguém que nunca a escreveu.</dd>
+      <dt>Ponte</dt><dd>Quem pode transformá-las?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-39">
+    <header>
+      <span class="id">040</span>
+      <span class="responsavel">Integrante 2 · Quem decide · passo 9</span>
+    </header>
+    <h3>Quem pode transformá-las?</h3>
+    <p class="sub">Como mudar uma lei que impede você de votar justamente em quem tem o poder de modificá-la?</p>
+    <dl>
+      <dt>Fala</dt><dd>Passem ao terceiro integrante. Como mudar a lei quando a própria lei exclui você da votação?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Passem ao terceiro integrante. Como mudar a lei quando a própria lei exclui você da votação?</dd>
+      <dt>Ponte</dt><dd>Passar ao integrante 3: Uma democracia sem mulheres?</dd>
+    </dl>
+    
+  </article>
+    </section>
+<section class="capitulo">
+      <h2>Integrante 3 <small>· A conquista da cidadania · telas 041–061 (21)</small></h2>
+      <article class="tela" id="tela-40">
+    <header>
+      <span class="id">041</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 1</span>
+    </header>
+    <h3>Uma democracia sem mulheres?</h3>
+    <p class="sub">Para conquistar o voto, as mulheres precisavam pressionar um Parlamento que não podiam ajudar a eleger.</p>
+    <dl>
+      <dt>Fala</dt><dd>Abram com o paradoxo de precisar convencer eleitores e legisladores para conquistar o direito de votar.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Abram com o paradoxo de precisar convencer eleitores e legisladores para conquistar o direito de votar.</dd>
+      <dt>Ponte</dt><dd>Sufrágio</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-41">
+    <header>
+      <span class="id">042</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 2</span>
+    </header>
+    <h3>Sufrágio</h3>
+    <p class="sub">O direito de escolher representantes é uma conquista. Poder disputar uma vaga e tomar decisões exige outros passos.</p>
+    <dl>
+      <dt>Fala</dt><dd>Diferenciem votar, candidatar-se e ocupar uma cadeira. Guardem essa distinção para o Brasil.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Diferenciem votar, candidatar-se e ocupar uma cadeira. Guardem essa distinção para o Brasil.</dd>
+      <dt>Ponte</dt><dd>Reino Unido • campanhas pelo voto</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-42">
+    <header>
+      <span class="id">043</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 3</span>
+    </header>
+    <h3>Reino Unido • campanhas pelo voto</h3>
+    <p class="sub">O objetivo era comum. A disputa entre as organizações britânicas era sobre como fazer o Parlamento ouvi-las.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem uma causa compartilhada e divergências sobre como pressionar o Parlamento.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem uma causa compartilhada e divergências sobre como pressionar o Parlamento.</dd>
+      <dt>Ponte</dt><dd>Millicent Fawcett</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-43">
+    <header>
+      <span class="id">044</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 4</span>
+    </header>
+    <h3>Millicent Fawcett</h3>
+    <p class="sub">A via constitucional apostava em petições, campanhas públicas e negociação com parlamentares.</p>
+    <dl>
+      <dt>Fala</dt><dd>Expliquem como petições, organização e negociação tentavam conquistar apoio parlamentar.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Expliquem como petições, organização e negociação tentavam conquistar apoio parlamentar.</dd>
+      <dt>Ponte</dt><dd>Emmeline Pankhurst</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-44">
+    <header>
+      <span class="id">045</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 5</span>
+    </header>
+    <h3>Emmeline Pankhurst</h3>
+    <p class="sub">À frente da WSPU, Pankhurst defendia a ação direta. O confronto dava visibilidade à exclusão política das mulheres.</p>
+    <dl>
+      <dt>Fala</dt><dd>Contextualizem a WSPU e a opção por táticas de confronto para ganhar visibilidade.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Contextualizem a WSPU e a opção por táticas de confronto para ganhar visibilidade.</dd>
+      <dt>Ponte</dt><dd>Passeatas, prisões e greves de fome</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-45">
+    <header>
+      <span class="id">046</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 6</span>
+    </header>
+    <h3>Passeatas, prisões e greves de fome</h3>
+    <p class="sub">A repressão levou militantes à prisão. Algumas transformaram o próprio corpo em instrumento de protesto.</p>
+    <dl>
+      <dt>Fala</dt><dd>Distingam formas de protesto e respostas do Estado. Os grupos não usaram todos os mesmos métodos.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Distingam formas de protesto e respostas do Estado. Os grupos não usaram todos os mesmos métodos.</dd>
+      <dt>Ponte</dt><dd>As Sufragistas</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-46">
+    <header>
+      <span class="id">047</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 7</span>
+    </header>
+    <h3>As Sufragistas</h3>
+    <p class="sub">O filme de 2015 dramatiza o conflito entre obedecer à lei e lutar para mudá-la. De quem é o ponto de vista?</p>
+    <dl>
+      <dt>Fala</dt><dd>Se houver trailer autorizado e conferido, perguntem de quem é o ponto de vista. Sem vídeo, descrevam o conflito entre obedecer e protestar.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Distingam o filme de um registro da época. De quem é o ponto de vista? Contraponham obediência e protesto.</dd>
+      <dt>Ponte</dt><dd>Uma lei injusta deve ser obedecida?</dd>
+    </dl>
+    <aside class="sem-video"><strong>Se o vídeo não reproduzir (As Sufragistas · trailer oficial):</strong> Dramatização de 2015. Não é um registro da época; observe o ponto de vista e contraponha obediência e protesto. <em>Universal Pictures Brasil · áudio a conferir · legendas em português observadas no trecho inicial · depende de internet; o player oficial do YouTube é a única via testada.</em></aside>
+  </article>
+<article class="tela" id="tela-47">
+    <header>
+      <span class="id">048</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 8</span>
+    </header>
+    <h3>Uma lei injusta deve ser obedecida?</h3>
+    <p class="sub">Obedecer pode preservar uma exclusão. Desobedecer pode custar a liberdade. Que razão justificaria cada decisão?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam uma razão para obedecer e uma para contestar. Retomem o custo de cada alternativa.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam uma razão para obedecer e uma para contestar. Retomem o custo de cada alternativa.</dd>
+      <dt>Ponte</dt><dd>Legalidade × legitimidade</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-48">
+    <header>
+      <span class="id">049</span>
+      <span class="responsavel">Integrante 3 · A petição · passo 9</span>
+    </header>
+    <h3>Legalidade × legitimidade</h3>
+    <p class="sub">A legalidade pergunta se a norma está em vigor. A legitimidade pergunta por que deveríamos aceitá-la.</p>
+    <dl>
+      <dt>Fala</dt><dd>Uma norma pode estar em vigor e ter sua justiça contestada. Quem decide se ela merece obediência?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Uma norma pode estar em vigor e ter sua justiça contestada. Quem decide se ela merece obediência?</dd>
+      <dt>Ponte</dt><dd>Enquanto isso, no Brasil…</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-49">
+    <header>
+      <span class="id">050</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 1</span>
+    </header>
+    <h3>Enquanto isso, no Brasil…</h3>
+    <p class="sub">No Brasil, a disputa pelo voto passou por associações, partidos e mudanças na legislação dos estados.</p>
+    <dl>
+      <dt>Fala</dt><dd>Façam a transição para as estratégias brasileiras. Evitem descrever o processo como simples cópia britânica.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Façam a transição para as estratégias brasileiras. Evitem descrever o processo como simples cópia britânica.</dd>
+      <dt>Ponte</dt><dd>Leolinda Daltro</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-50">
+    <header>
+      <span class="id">051</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 2</span>
+    </header>
+    <h3>Leolinda Daltro</h3>
+    <p class="sub">Em 1910, o Partido Republicano Feminino reuniu mulheres que podiam se organizar politicamente, mas ainda não podiam votar.</p>
+    <dl>
+      <dt>Fala</dt><dd>O Partido Republicano Feminino organizava politicamente mulheres excluídas do voto. Explorem esse aparente paradoxo.</dd>
+      <dt>Notas privadas</dt><dd class="notas">O Partido Republicano Feminino organizava politicamente mulheres excluídas do voto. Explorem esse aparente paradoxo.</dd>
+      <dt>Ponte</dt><dd>Bertha Lutz</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-51">
+    <header>
+      <span class="id">052</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 3</span>
+    </header>
+    <h3>Bertha Lutz</h3>
+    <p class="sub">Em 1922, a Federação Brasileira pelo Progresso Feminino articulou entidades e lideranças em defesa dos direitos políticos.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem a Federação Brasileira pelo Progresso Feminino e sua articulação por direitos políticos.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem a Federação Brasileira pelo Progresso Feminino e sua articulação por direitos políticos.</dd>
+      <dt>Ponte</dt><dd>Rio Grande do Norte</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-52">
+    <header>
+      <span class="id">053</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 4</span>
+    </header>
+    <h3>Rio Grande do Norte</h3>
+    <p class="sub">Em Mossoró, em 1927, Celina Guimarães Viana conseguiu se alistar como eleitora com base na legislação estadual.</p>
+    <dl>
+      <dt>Fala</dt><dd>A legislação estadual abriu espaço ao alistamento feminino. Citem Celina Guimarães Viana em Mossoró.</dd>
+      <dt>Notas privadas</dt><dd class="notas">A legislação estadual abriu espaço ao alistamento feminino. Citem Celina Guimarães Viana em Mossoró.</dd>
+      <dt>Ponte</dt><dd>Código Eleitoral</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-53">
+    <header>
+      <span class="id">054</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 5</span>
+    </header>
+    <h3>Código Eleitoral</h3>
+    <p class="sub">Em 1932, o Brasil reconheceu o voto feminino em âmbito nacional. Pessoas analfabetas continuaram excluídas.</p>
+    <dl>
+      <dt>Fala</dt><dd>O voto feminino ganhou reconhecimento nacional. Lembrem que outras exclusões eleitorais persistiram, como a das pessoas analfabetas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">O voto feminino ganhou reconhecimento nacional. Lembrem que outras exclusões eleitorais persistiram, como a das pessoas analfabetas.</dd>
+      <dt>Ponte</dt><dd>Carlota Pereira de Queirós</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-54">
+    <header>
+      <span class="id">055</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 6</span>
+    </header>
+    <h3>Carlota Pereira de Queirós</h3>
+    <p class="sub">Eleita em 1933, a primeira deputada federal do Brasil passou a participar da elaboração da nova Constituição.</p>
+    <dl>
+      <dt>Fala</dt><dd>A eleição da primeira deputada federal marca a passagem de eleitora a representante na Constituinte.</dd>
+      <dt>Notas privadas</dt><dd class="notas">A eleição da primeira deputada federal marca a passagem de eleitora a representante na Constituinte.</dd>
+      <dt>Ponte</dt><dd>Antonieta de Barros</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-55">
+    <header>
+      <span class="id">056</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 7</span>
+    </header>
+    <h3>Antonieta de Barros</h3>
+    <p class="sub">Professora e jornalista negra, foi eleita deputada estadual em Santa Catarina em 1934. Quem conta essa história hoje?</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem a professora e jornalista negra eleita deputada estadual em Santa Catarina. Por que lembrar sua profissão?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem a professora e jornalista negra eleita deputada estadual em Santa Catarina. Por que lembrar sua profissão?</dd>
+      <dt>Ponte</dt><dd>Quem entra na memória do país?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-56">
+    <header>
+      <span class="id">057</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 8</span>
+    </header>
+    <h3>Quem entra na memória do país?</h3>
+    <p class="sub">Entre o mandato de Antonieta e o reconhecimento nacional, o que se perde quando um nome sai dos livros?</p>
+    <dl>
+      <dt>Fala</dt><dd>Exibam a matéria da NSC. Se falhar, contem que a parlamentar foi inscrita no Livro dos Heróis e Heroínas da Pátria.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Antonieta, professora e jornalista, foi eleita em 1934. Em 2023, seu nome entrou no Livro dos Heróis e Heroínas da Pátria.</dd>
+      <dt>Ponte</dt><dd>Votar</dd>
+    </dl>
+    <aside class="sem-video"><strong>Sem vídeo (Quem entra na memória do país?):</strong> Eleita deputada estadual em 1934, a professora e jornalista Antonieta de Barros entrou no Livro dos Heróis e Heroínas da Pátria em 2023. <em>O original do Globoplay não pode ser incorporado; esta síntese local não é reprodução.</em></aside>
+  </article>
+<article class="tela" id="tela-57">
+    <header>
+      <span class="id">058</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 9</span>
+    </header>
+    <h3>Votar</h3>
+    <p class="sub">Com o voto, uma pessoa participa da escolha de quem vai representá-la. Ainda não sabemos quem pode disputar a vaga.</p>
+    <dl>
+      <dt>Fala</dt><dd>Quem pode participar da escolha? Retomem o Código de 1932.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Quem pode participar da escolha? Retomem o Código de 1932.</dd>
+      <dt>Ponte</dt><dd>Ser votada</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-58">
+    <header>
+      <span class="id">059</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 10</span>
+    </header>
+    <h3>Ser votada</h3>
+    <p class="sub">Para chegar à cédula, uma candidatura precisa de tempo, organização, recursos e apoio partidário.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apontem recursos necessários a uma campanha, como tempo, organização e apoio partidário.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apontem recursos necessários a uma campanha, como tempo, organização e apoio partidário.</dd>
+      <dt>Ponte</dt><dd>Exercer o poder</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-59">
+    <header>
+      <span class="id">060</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 11</span>
+    </header>
+    <h3>Exercer o poder</h3>
+    <p class="sub">O mandato abre as portas das comissões e das votações. O peso de cada voz também depende de alianças e posições de liderança.</p>
+    <dl>
+      <dt>Fala</dt><dd>Ganhar uma cadeira abre acesso a comissões, debates e votações. A influência não é idêntica entre representantes.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Ganhar uma cadeira abre acesso a comissões, debates e votações. A influência não é idêntica entre representantes.</dd>
+      <dt>Ponte</dt><dd>São conquistas equivalentes?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-60">
+    <header>
+      <span class="id">061</span>
+      <span class="responsavel">Integrante 3 · Arquivo brasileiro · passo 12</span>
+    </header>
+    <h3>São conquistas equivalentes?</h3>
+    <p class="sub">Há uma distância entre poder votar, disputar a eleição e ocupar uma cadeira. Quanto dela conseguimos medir?</p>
+    <dl>
+      <dt>Fala</dt><dd>Entreguem ao quarto integrante a tarefa de medir quantas mulheres chegaram às cadeiras.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Entreguem ao quarto integrante a tarefa de medir quantas mulheres chegaram às cadeiras.</dd>
+      <dt>Ponte</dt><dd>Passar ao integrante 4: Brasil, 2026</dd>
+    </dl>
+    
+  </article>
+    </section>
+<section class="capitulo">
+      <h2>Integrante 4 <small>· O mundo que habitamos · telas 062–103 (42)</small></h2>
+      <article class="tela" id="tela-61">
+    <header>
+      <span class="id">062</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 1</span>
+    </header>
+    <h3>Brasil, 2026</h3>
+    <p class="sub">O resultado da eleição para a Câmara dos Deputados permite contar quem conquistou uma vaga na próxima legislatura.</p>
+    <dl>
+      <dt>Fala</dt><dd>Identifiquem a eleição para a Câmara dos Deputados. O mandato começa em fevereiro de 2027.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Identifiquem a eleição para a Câmara dos Deputados. O mandato começa em fevereiro de 2027.</dd>
+      <dt>Ponte</dt><dd>94 anos desde 1932</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-62">
+    <header>
+      <span class="id">063</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 2</span>
+    </header>
+    <h3>94 anos desde 1932</h3>
+    <p class="sub">Quase um século separa o reconhecimento nacional do voto feminino da eleição de 2026. Como ficou a distribuição das vagas?</p>
+    <dl>
+      <dt>Fala</dt><dd>Perguntem o que o intervalo entre a conquista do voto e essa eleição permite observar.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Perguntem o que o intervalo entre a conquista do voto e essa eleição permite observar.</dd>
+      <dt>Ponte</dt><dd>Quem nos representa?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-63">
+    <header>
+      <span class="id">064</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 3</span>
+    </header>
+    <h3>Quem nos representa?</h3>
+    <p class="sub">Antes de ver o resultado, faça uma estimativa: de cada dez cadeiras da Câmara, quantas foram conquistadas por mulheres?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam à turma que estime a participação das mulheres antes de revelar o resultado.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam à turma que estime a participação das mulheres antes de revelar o resultado.</dd>
+      <dt>Ponte</dt><dd>513 cadeiras</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-64">
+    <header>
+      <span class="id">065</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 4</span>
+    </header>
+    <h3>513 cadeiras</h3>
+    <p class="sub">Cada marca representa uma vaga na Câmara dos Deputados. A posição no desenho não indica partido nem estado.</p>
+    <dl>
+      <dt>Fala</dt><dd>Mostrem o total. Cada marca vale uma vaga e a posição não representa partido.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Mostrem o total. Cada marca vale uma vaga e a posição não representa partido.</dd>
+      <dt>Ponte</dt><dd>109 eleitas</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-65">
+    <header>
+      <span class="id">066</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 5</span>
+    </header>
+    <h3>109 eleitas</h3>
+    <p class="sub">Na eleição de 2026, as mulheres conquistaram 109 das 513 vagas em disputa na Câmara dos Deputados.</p>
+    <dl>
+      <dt>Fala</dt><dd>Destaquem 109 marcas sem mover as demais. Mantenham o total visível.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Destaquem 109 marcas sem mover as demais. Mantenham o total visível.</dd>
+      <dt>Ponte</dt><dd>21,2%</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-66">
+    <header>
+      <span class="id">067</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 6</span>
+    </header>
+    <h3>21,2%</h3>
+    <p class="sub">Dividindo 109 por 513, chegamos à parcela das cadeiras conquistadas por mulheres em 2026: pouco mais de um quinto.</p>
+    <dl>
+      <dt>Fala</dt><dd>Dividam 109 por 513. Expliquem que se trata de eleitas para a próxima legislatura.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Dividam 109 por 513. Expliquem que se trata de eleitas para a próxima legislatura.</dd>
+      <dt>Ponte</dt><dd>90 eleitas</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-67">
+    <header>
+      <span class="id">068</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 7</span>
+    </header>
+    <h3>90 eleitas</h3>
+    <p class="sub">Em 2022, 90 mulheres foram eleitas para as mesmas 513 vagas. O tamanho da Câmara não mudou.</p>
+    <dl>
+      <dt>Fala</dt><dd>Voltem à eleição anterior com o mesmo denominador. Mantenham as 90 marcas de referência.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Voltem à eleição anterior com o mesmo denominador. Mantenham as 90 marcas de referência.</dd>
+      <dt>Ponte</dt><dd>109 eleitas</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-68">
+    <header>
+      <span class="id">069</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 8</span>
+    </header>
+    <h3>109 eleitas</h3>
+    <p class="sub">Em 2026, foram 19 cadeiras a mais que em 2022. O contorno marca a diferença entre os totais, não as reeleições.</p>
+    <dl>
+      <dt>Fala</dt><dd>Acrescentem as 19 vagas de diferença. Os pontos representam quantidades, sem identificar reeleições.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Acrescentem as 19 vagas de diferença. Os pontos representam quantidades, sem identificar reeleições.</dd>
+      <dt>Ponte</dt><dd>Mais 19 cadeiras</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-69">
+    <header>
+      <span class="id">070</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 9</span>
+    </header>
+    <h3>Mais 19 cadeiras</h3>
+    <p class="sub">A bancada cresceu 21,1% em relação a 2022. Ainda assim, as mulheres conquistaram apenas 21,2% das vagas.</p>
+    <dl>
+      <dt>Fala</dt><dd>Expliquem como crescimento e baixa participação podem coexistir.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Expliquem como crescimento e baixa participação podem coexistir.</dd>
+      <dt>Ponte</dt><dd>Que condições permitem disputar uma eleição?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-70">
+    <header>
+      <span class="id">071</span>
+      <span class="responsavel">Integrante 4 · Plenário · passo 10</span>
+    </header>
+    <h3>Que condições permitem disputar uma eleição?</h3>
+    <p class="sub">Tempo para fazer campanha, financiamento e apoio partidário são caminhos de investigação. O resultado eleitoral não explica sozinho as causas.</p>
+    <dl>
+      <dt>Fala</dt><dd>Nomeiem tempo, recursos e redes de apoio como hipóteses. A contagem de cadeiras não isola causas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Nomeiem tempo, recursos e redes de apoio como hipóteses. A contagem de cadeiras não isola causas.</dd>
+      <dt>Ponte</dt><dd>E no mundo?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-71">
+    <header>
+      <span class="id">072</span>
+      <span class="responsavel">Integrante 4 · Outro universo · passo 1</span>
+    </header>
+    <h3>E no mundo?</h3>
+    <p class="sub">Mudam a data e a pergunta. Agora contamos os assentos ocupados em todas as câmaras dos parlamentos nacionais.</p>
+    <dl>
+      <dt>Fala</dt><dd>Troquem o universo de observação. Agora entram parlamentos nacionais com uma ou duas câmaras.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Troquem o universo de observação. Agora entram parlamentos nacionais com uma ou duas câmaras.</dd>
+      <dt>Ponte</dt><dd>1º de janeiro de 2026</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-72">
+    <header>
+      <span class="id">073</span>
+      <span class="responsavel">Integrante 4 · Outro universo · passo 2</span>
+    </header>
+    <h3>1º de janeiro de 2026</h3>
+    <p class="sub">O levantamento mundial da União Interparlamentar é anterior à eleição brasileira de 2026.</p>
+    <dl>
+      <dt>Fala</dt><dd>Fixem a data do retrato mundial. É anterior à eleição brasileira mostrada.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Fixem a data do retrato mundial. É anterior à eleição brasileira mostrada.</dd>
+      <dt>Ponte</dt><dd>27,5%</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-73">
+    <header>
+      <span class="id">074</span>
+      <span class="responsavel">Integrante 4 · Outro universo · passo 3</span>
+    </header>
+    <h3>27,5%</h3>
+    <p class="sub">Essa era a participação das mulheres nos assentos dos parlamentos nacionais, somadas todas as câmaras.</p>
+    <dl>
+      <dt>Fala</dt><dd>Atribuam o dado à União Interparlamentar. Identifiquem a participação de mulheres.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Atribuam o dado à União Interparlamentar. Identifiquem a participação de mulheres.</dd>
+      <dt>Ponte</dt><dd>Parlamentos nacionais</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-74">
+    <header>
+      <span class="id">075</span>
+      <span class="responsavel">Integrante 4 · Outro universo · passo 4</span>
+    </header>
+    <h3>Parlamentos nacionais</h3>
+    <p class="sub">São 12.082 mulheres em 43.995 assentos. O conjunto inclui países com uma ou duas câmaras e não permite um ranking com a eleição brasileira.</p>
+    <dl>
+      <dt>Fala</dt><dd>O Brasil anterior considerava eleitas para uma câmara. Evitem ordenar os dois dados como um ranking.</dd>
+      <dt>Notas privadas</dt><dd class="notas">O Brasil anterior considerava eleitas para uma câmara. Evitem ordenar os dois dados como um ranking.</dd>
+      <dt>Ponte</dt><dd>Pouco mais de uma em quatro cadeiras</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-75">
+    <header>
+      <span class="id">076</span>
+      <span class="responsavel">Integrante 4 · Outro universo · passo 5</span>
+    </header>
+    <h3>Pouco mais de uma em quatro cadeiras</h3>
+    <p class="sub">A média mundial reúne realidades muito distintas. O que determina quem chega a disputar uma vaga?</p>
+    <dl>
+      <dt>Fala</dt><dd>Traduzam o percentual em linguagem cotidiana. Uma média mundial esconde grande variação.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Traduzam o percentual em linguagem cotidiana. Uma média mundial esconde grande variação.</dd>
+      <dt>Ponte</dt><dd>Onde começa a exclusão política?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-76">
+    <header>
+      <span class="id">077</span>
+      <span class="responsavel">Integrante 4 · Outro universo · passo 6</span>
+    </header>
+    <h3>Onde começa a exclusão política?</h3>
+    <p class="sub">Antes de uma cadeira no Parlamento, há uma carteira na escola. Quem consegue completar a própria formação?</p>
+    <dl>
+      <dt>Fala</dt><dd>Façam a passagem da cadeira parlamentar para a cadeira escolar. Quem pode completar a formação?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Façam a passagem da cadeira parlamentar para a cadeira escolar. Quem pode completar a formação?</dd>
+      <dt>Ponte</dt><dd>Afeganistão</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-77">
+    <header>
+      <span class="id">078</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 1</span>
+    </header>
+    <h3>Afeganistão</h3>
+    <p class="sub">Para entender uma restrição ao direito de estudar, é preciso identificar quem impôs a regra e quem a contesta.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem um caso específico de restrição institucional. Evitem generalizações sobre a população ou o islamismo.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem um caso específico de restrição institucional. Evitem generalizações sobre a população ou o islamismo.</dd>
+      <dt>Ponte</dt><dd>Cabul</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-78">
+    <header>
+      <span class="id">079</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 2</span>
+    </header>
+    <h3>Cabul</h3>
+    <p class="sub">Em agosto de 2021, o Talibã tomou a capital do Afeganistão. O que uma mudança de governo pode fazer com a rotina de uma aluna?</p>
+    <dl>
+      <dt>Fala</dt><dd>Situem a tomada da capital. Perguntem o que uma mudança de governo pode alterar na rotina escolar.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Situem a tomada da capital. Perguntem o que uma mudança de governo pode alterar na rotina escolar.</dd>
+      <dt>Ponte</dt><dd>O Talibã retorna ao poder</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-79">
+    <header>
+      <span class="id">080</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 3</span>
+    </header>
+    <h3>O Talibã retorna ao poder</h3>
+    <p class="sub">As decisões das novas autoridades alteraram o acesso das meninas à escola. Elas não expressam a opinião de toda a população.</p>
+    <dl>
+      <dt>Fala</dt><dd>Distingam as decisões das autoridades de facto das opiniões das pessoas que vivem no país.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Distingam as decisões das autoridades de facto das opiniões das pessoas que vivem no país.</dd>
+      <dt>Ponte</dt><dd>O que um governo pode interromper?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-80">
+    <header>
+      <span class="id">081</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 4</span>
+    </header>
+    <h3>O que um governo pode interromper?</h3>
+    <p class="sub">Imagine terminar o ano letivo com aprovação e descobrir que a escola não vai receber você na série seguinte.</p>
+    <dl>
+      <dt>Fala</dt><dd>Imaginem uma estudante que termina uma série e descobre que não pode iniciar a próxima.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Imaginem uma estudante que termina uma série e descobre que não pode iniciar a próxima.</dd>
+      <dt>Ponte</dt><dd>Ensino secundário</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-81">
+    <header>
+      <span class="id">082</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 5</span>
+    </header>
+    <h3>Ensino secundário</h3>
+    <p class="sub">Para as meninas afegãs, a proibição de seguir na escola depois do 6º ano interrompeu a educação formal.</p>
+    <dl>
+      <dt>Fala</dt><dd>Expliquem o impedimento de continuar a educação formal para meninas. Delimitem a etapa atingida.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Expliquem o impedimento de continuar a educação formal para meninas. Delimitem a etapa atingida.</dd>
+      <dt>Ponte</dt><dd>Universidades</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-82">
+    <header>
+      <span class="id">083</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 6</span>
+    </header>
+    <h3>Universidades</h3>
+    <p class="sub">Em dezembro de 2022, o Talibã suspendeu o acesso das mulheres às universidades, inclusive das que já haviam terminado a escola.</p>
+    <dl>
+      <dt>Fala</dt><dd>A suspensão do acesso universitário atingiu também quem já tinha concluído a escola.</dd>
+      <dt>Notas privadas</dt><dd class="notas">A suspensão do acesso universitário atingiu também quem já tinha concluído a escola.</dd>
+      <dt>Ponte</dt><dd>Vida pública</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-83">
+    <header>
+      <span class="id">084</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 7</span>
+    </header>
+    <h3>Vida pública</h3>
+    <p class="sub">Ao fechar a porta da formação profissional, o governo também restringe o acesso ao trabalho e aos espaços de decisão.</p>
+    <dl>
+      <dt>Fala</dt><dd>Relacionem as restrições ao estudo e ao trabalho com o acesso a profissões e espaços de decisão.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Relacionem as restrições ao estudo e ao trabalho com o acesso a profissões e espaços de decisão.</dd>
+      <dt>Ponte</dt><dd>Autonomia</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-84">
+    <header>
+      <span class="id">085</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 8</span>
+    </header>
+    <h3>Autonomia</h3>
+    <p class="sub">Uma estudante quer ser médica. Até onde pode levar esse projeto se a universidade não aceita sua matrícula?</p>
+    <dl>
+      <dt>Fala</dt><dd>Perguntem o que resta do projeto de ser médica se o acesso à formação é bloqueado.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Perguntem o que resta do projeto de ser médica se o acesso à formação é bloqueado.</dd>
+      <dt>Ponte</dt><dd>Mulheres contestam a proibição</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-85">
+    <header>
+      <span class="id">086</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 9</span>
+    </header>
+    <h3>Mulheres contestam a proibição</h3>
+    <p class="sub">As manifestações de afegãs contra a medida revelam um conflito dentro do país. Quem tem voz para definir o futuro da educação?</p>
+    <dl>
+      <dt>Fala</dt><dd>Exibam os protestos do Jornal da Globo. Se o vídeo falhar, destaquem a contestação pública pelas próprias afegãs.</dd>
+      <dt>Notas privadas</dt><dd class="notas">O Jornal da Globo registrou a contestação pública às restrições. Ouçam a pergunta: quem tem voz para definir a cultura?</dd>
+      <dt>Ponte</dt><dd>Quem decide o futuro de uma estudante?</dd>
+    </dl>
+    <aside class="sem-video"><strong>Sem vídeo (Mulheres contestam a proibição):</strong> Em dezembro de 2022, o Talibã suspendeu o ensino universitário para mulheres. Manifestantes saíram às ruas para contestar a decisão. <em>O original do Globoplay não pode ser incorporado; esta síntese local não é reprodução.</em></aside>
+  </article>
+<article class="tela" id="tela-86">
+    <header>
+      <span class="id">087</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 10</span>
+    </header>
+    <h3>Quem decide o futuro de uma estudante?</h3>
+    <p class="sub">As aspirações de uma aluna e as ordens de um governo podem apontar para futuros muito diferentes.</p>
+    <dl>
+      <dt>Fala</dt><dd>Voltem à diferença entre as decisões do governo e as aspirações das estudantes.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Voltem à diferença entre as decisões do governo e as aspirações das estudantes.</dd>
+      <dt>Ponte</dt><dd>Mais de 2,6 milhões</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-87">
+    <header>
+      <span class="id">088</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 11</span>
+    </header>
+    <h3>Mais de 2,6 milhões</h3>
+    <p class="sub">É o número de meninas que ficaram sem acesso ao ensino secundário no Afeganistão desde 2021, segundo o UNICEF.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem a estimativa acumulada do UNICEF publicada em 2026. Evitem tratá-la como total de um único ano.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem a estimativa acumulada do UNICEF publicada em 2026. Evitem tratá-la como total de um único ano.</dd>
+      <dt>Ponte</dt><dd>Sem acesso ao ensino secundário</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-88">
+    <header>
+      <span class="id">089</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 12</span>
+    </header>
+    <h3>Sem acesso ao ensino secundário</h3>
+    <p class="sub">A estimativa de mais de 2,6 milhões de meninas acumula os efeitos da proibição desde 2021. Não é a evasão de um único ano.</p>
+    <dl>
+      <dt>Fala</dt><dd>Mantenham o número junto ao período. Diferenciem a barreira específica de evasão escolar em geral.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Mantenham o número junto ao período. Diferenciem a barreira específica de evasão escolar em geral.</dd>
+      <dt>Ponte</dt><dd>O que acontece com a próxima geração?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-89">
+    <header>
+      <span class="id">090</span>
+      <span class="responsavel">Integrante 4 · Uma cadeira vazia · passo 13</span>
+    </header>
+    <h3>O que acontece com a próxima geração?</h3>
+    <p class="sub">Se as estudantes de hoje não puderem se formar, quem vai ensinar nas escolas e atender nos hospitais de amanhã?</p>
+    <dl>
+      <dt>Fala</dt><dd>Perguntem quem poderá formar futuras professoras e profissionais de saúde. Apresentem um risco, sem prever números.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Perguntem quem poderá formar futuras professoras e profissionais de saúde. Apresentem um risco, sem prever números.</dd>
+      <dt>Ponte</dt><dd>Uma menina afegã chega ao Brasil</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-90">
+    <header>
+      <span class="id">091</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 1</span>
+    </header>
+    <h3>Uma menina afegã chega ao Brasil</h3>
+    <p class="sub">Em Poá, no estado de São Paulo, uma história individual mostra como o acesso à educação pode mudar com o lugar.</p>
+    <dl>
+      <dt>Fala</dt><dd>Introduzam o relato individual. Uma trajetória ilustra uma experiência e não resume um país.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Introduzam o relato individual. Uma trajetória ilustra uma experiência e não resume um país.</dd>
+      <dt>Ponte</dt><dd>A primeira ida à escola</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-91">
+    <header>
+      <span class="id">092</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 2</span>
+    </header>
+    <h3>A primeira ida à escola</h3>
+    <p class="sub">A reportagem acompanha uma trajetória. O que ela permite entender sobre as condições para aprender?</p>
+    <dl>
+      <dt>Fala</dt><dd>Exibam o Profissão Repórter (vídeo local, sem internet). Se houver falha de reprodução, contem que a menina iniciou a vida escolar após chegar a Poá, em São Paulo.</dd>
+      <dt>Notas privadas</dt><dd class="notas">O Profissão Repórter contou a história da menina que começou a estudar após chegar a Poá, em São Paulo. É uma trajetória individual.</dd>
+      <dt>Ponte</dt><dd>O que mudou nela?</dd>
+    </dl>
+    <aside class="sem-video"><strong>Sem vídeo (A primeira ida à escola):</strong> O Profissão Repórter acompanhou uma menina afegã que começou a estudar após chegar a Poá, em São Paulo. A sala de aula na foto é ilustrativa. <em>O original do Globoplay não pode ser incorporado; esta síntese local não é reprodução.</em></aside>
+  </article>
+<article class="tela" id="tela-92">
+    <header>
+      <span class="id">093</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 3</span>
+    </header>
+    <h3>O que mudou nela?</h3>
+    <p class="sub">A menina já tinha capacidade de aprender antes da matrícula. O que a nova escola tornou possível?</p>
+    <dl>
+      <dt>Fala</dt><dd>Deixem a pergunta em aberto. A capacidade de aprender já existia antes da matrícula.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Deixem a pergunta em aberto. A capacidade de aprender já existia antes da matrícula.</dd>
+      <dt>Ponte</dt><dd>O que mudou ao redor dela?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-93">
+    <header>
+      <span class="id">094</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 4</span>
+    </header>
+    <h3>O que mudou ao redor dela?</h3>
+    <p class="sub">Uma escola passou a recebê-la. A entrada na sala abriu espaço para aprender, brincar e construir novas relações.</p>
+    <dl>
+      <dt>Fala</dt><dd>Identifiquem a possibilidade institucional de frequentar a escola. Retomem o conceito de socialização.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Identifiquem a possibilidade institucional de frequentar a escola. Retomem o conceito de socialização.</dd>
+      <dt>Ponte</dt><dd>Quem fala por uma cultura?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-94">
+    <header>
+      <span class="id">095</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 5</span>
+    </header>
+    <h3>Quem fala por uma cultura?</h3>
+    <p class="sub">As mulheres que protestaram também fazem parte da sociedade afegã. Quem desaparece quando falamos de uma cultura como se tivesse uma só voz?</p>
+    <dl>
+      <dt>Fala</dt><dd>Lembrem as manifestantes. Pessoas que compartilham um contexto podem discordar sobre suas normas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Lembrem as manifestantes. Pessoas que compartilham um contexto podem discordar sobre suas normas.</dd>
+      <dt>Ponte</dt><dd>Etnocentrismo</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-95">
+    <header>
+      <span class="id">096</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 6</span>
+    </header>
+    <h3>Etnocentrismo</h3>
+    <p class="sub">É tomar os costumes do próprio grupo como medida para julgar todas as outras maneiras de viver.</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam um exemplo de alguém que toma os próprios costumes como medida universal.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam um exemplo de alguém que toma os próprios costumes como medida universal.</dd>
+      <dt>Ponte</dt><dd>Quando o meu costume vira a medida de todos</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-96">
+    <header>
+      <span class="id">097</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 7</span>
+    </header>
+    <h3>Quando o meu costume vira a medida de todos</h3>
+    <p class="sub">Criticar a decisão de um governo é diferente de declarar inferior toda uma população. Onde traçamos esse limite?</p>
+    <dl>
+      <dt>Fala</dt><dd>Distingam criticar uma política específica de classificar um povo inteiro como inferior.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Distingam criticar uma política específica de classificar um povo inteiro como inferior.</dd>
+      <dt>Ponte</dt><dd>Relativismo cultural</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-97">
+    <header>
+      <span class="id">098</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 8</span>
+    </header>
+    <h3>Relativismo cultural</h3>
+    <p class="sub">Entender uma prática em seu contexto exige ouvir também as pessoas que discordam dela e tentam mudá-la.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem o esforço de entender uma prática em seu contexto e ouvir diferentes vozes internas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem o esforço de entender uma prática em seu contexto e ouvir diferentes vozes internas.</dd>
+      <dt>Ponte</dt><dd>Compreender práticas em seu contexto</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-98">
+    <header>
+      <span class="id">099</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 9</span>
+    </header>
+    <h3>Compreender práticas em seu contexto</h3>
+    <p class="sub">Quem criou a regra? Que alternativas existem para quem discorda? O que acontece com quem desobedece?</p>
+    <dl>
+      <dt>Fala</dt><dd>Identifiquem quem estabeleceu a regra, quem a contesta e quais sanções existem.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Identifiquem quem estabeleceu a regra, quem a contesta e quais sanções existem.</dd>
+      <dt>Ponte</dt><dd>Compreender significa concordar?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-99">
+    <header>
+      <span class="id">100</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 10</span>
+    </header>
+    <h3>Compreender significa concordar?</h3>
+    <p class="sub">Explicar por que uma regra existe deixa em aberto outra pergunta: há boas razões para aceitá-la?</p>
+    <dl>
+      <dt>Fala</dt><dd>Separem o esforço de explicar uma prática do juízo sobre sua legitimidade.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Separem o esforço de explicar uma prática do juízo sobre sua legitimidade.</dd>
+      <dt>Ponte</dt><dd>Existem direitos universais?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-100">
+    <header>
+      <span class="id">101</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 11</span>
+    </header>
+    <h3>Existem direitos universais?</h3>
+    <p class="sub">Que argumento em defesa da educação de uma menina valeria tanto em Cabul quanto em Poá?</p>
+    <dl>
+      <dt>Fala</dt><dd>Experimentem defender o acesso à educação com base na dignidade e na autonomia.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Experimentem defender o acesso à educação com base na dignidade e na autonomia.</dd>
+      <dt>Ponte</dt><dd>Como respeitar diferenças culturais?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-101">
+    <header>
+      <span class="id">102</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 12</span>
+    </header>
+    <h3>Como respeitar diferenças culturais?</h3>
+    <p class="sub">Ouvir quem sofre os efeitos de uma norma é um começo. Como defender sua autonomia sem falar em seu lugar?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam um critério que preserve a diversidade e permita ouvir quem sofre restrições.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam um critério que preserve a diversidade e permita ouvir quem sofre restrições.</dd>
+      <dt>Ponte</dt><dd>Quando surge a responsabilidade ética?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-102">
+    <header>
+      <span class="id">103</span>
+      <span class="responsavel">Integrante 4 · A escola em Poá · passo 13</span>
+    </header>
+    <h3>Quando surge a responsabilidade ética?</h3>
+    <p class="sub">E se a lei permitir que todos estudem, mas uma pessoa não conseguir sair de casa no horário da aula?</p>
+    <dl>
+      <dt>Fala</dt><dd>Passem ao quinto integrante. E quando a lei permite estudar, mas outras condições impedem a frequência?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Passem ao quinto integrante. E quando a lei permite estudar, mas outras condições impedem a frequência?</dd>
+      <dt>Ponte</dt><dd>Passar ao integrante 5: E quando não existe proibição explícita?</dd>
+    </dl>
+    
+  </article>
+    </section>
+<section class="capitulo">
+      <h2>Integrante 5 <small>· A liberdade de escolher · telas 104–153 (50)</small></h2>
+      <article class="tela" id="tela-103">
+    <header>
+      <span class="id">104</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 1</span>
+    </header>
+    <h3>E quando não existe proibição explícita?</h3>
+    <p class="sub">Uma barreira de horário e uma proibição estatal têm origens diferentes. Ambas nos levam a perguntar quem consegue estudar.</p>
+    <dl>
+      <dt>Fala</dt><dd>Comparem tipos de obstáculo sem equiparar uma proibição estatal e uma distribuição desigual do tempo.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Comparem tipos de obstáculo sem equiparar uma proibição estatal e uma distribuição desigual do tempo.</dd>
+      <dt>Ponte</dt><dd>Uma aula à noite</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-104">
+    <header>
+      <span class="id">105</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 2</span>
+    </header>
+    <h3>Uma aula à noite</h3>
+    <p class="sub">Duas pessoas têm matrícula na turma das 19h. Nesse mesmo horário, uma delas precisa cuidar de um familiar.</p>
+    <dl>
+      <dt>Fala</dt><dd>Imaginem duas pessoas matriculadas na mesma turma. Uma delas cuida de um familiar nesse horário.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Imaginem duas pessoas matriculadas na mesma turma. Uma delas cuida de um familiar nesse horário.</dd>
+      <dt>Ponte</dt><dd>Direito de estudar</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-105">
+    <header>
+      <span class="id">106</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 3</span>
+    </header>
+    <h3>Direito de estudar</h3>
+    <p class="sub">Ter uma vaga garante o direito de entrar. Quem consegue estar na sala quando a aula começa?</p>
+    <dl>
+      <dt>Fala</dt><dd>A matrícula garante uma vaga. Quem consegue comparecer?</dd>
+      <dt>Notas privadas</dt><dd class="notas">A matrícula garante uma vaga. Quem consegue comparecer?</dd>
+      <dt>Ponte</dt><dd>Direito de trabalhar</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-106">
+    <header>
+      <span class="id">107</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 4</span>
+    </header>
+    <h3>Direito de trabalhar</h3>
+    <p class="sub">Uma oferta de emprego exige disponibilidade à noite. Quem pode aceitar se não houver com quem dividir o cuidado?</p>
+    <dl>
+      <dt>Fala</dt><dd>Um emprego pode exigir horários incompatíveis com o cuidado. Quem consegue aceitar a oferta?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Um emprego pode exigir horários incompatíveis com o cuidado. Quem consegue aceitar a oferta?</dd>
+      <dt>Ponte</dt><dd>Direito de governar</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-107">
+    <header>
+      <span class="id">108</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 5</span>
+    </header>
+    <h3>Direito de governar</h3>
+    <p class="sub">Reuniões partidárias e votações também têm horário. Quem fica livre para participar das decisões?</p>
+    <dl>
+      <dt>Fala</dt><dd>Uma reunião partidária também requer disponibilidade. Retomem a diferença entre votar e exercer poder.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Uma reunião partidária também requer disponibilidade. Retomem a diferença entre votar e exercer poder.</dd>
+      <dt>Ponte</dt><dd>As condições são iguais?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-108">
+    <header>
+      <span class="id">109</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 6</span>
+    </header>
+    <h3>As condições são iguais?</h3>
+    <p class="sub">A aula começou. Uma carteira ficou vazia porque ninguém pôde assumir o cuidado do familiar.</p>
+    <dl>
+      <dt>Fala</dt><dd>Voltem às duas pessoas matriculadas. Uma falta à aula porque não encontrou quem cuide do familiar.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Voltem às duas pessoas matriculadas. Uma falta à aula porque não encontrou quem cuide do familiar.</dd>
+      <dt>Ponte</dt><dd>Igualdade formal</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-109">
+    <header>
+      <span class="id">110</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 7</span>
+    </header>
+    <h3>Igualdade formal</h3>
+    <p class="sub">A regra de matrícula é a mesma para as duas pessoas. No papel, ambas têm o mesmo direito.</p>
+    <dl>
+      <dt>Fala</dt><dd>Ambas podem se matricular. A regra reconhece o mesmo direito.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Ambas podem se matricular. A regra reconhece o mesmo direito.</dd>
+      <dt>Ponte</dt><dd>Igualdade material</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-110">
+    <header>
+      <span class="id">111</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 8</span>
+    </header>
+    <h3>Igualdade material</h3>
+    <p class="sub">Dividir tarefas, contar com uma creche ou combinar uma rede de apoio pode fazer a vaga virar presença.</p>
+    <dl>
+      <dt>Fala</dt><dd>Perguntem o que uma creche, uma rede de apoio ou a divisão de tarefas mudaria.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Perguntem o que uma creche, uma rede de apoio ou a divisão de tarefas mudaria.</dd>
+      <dt>Ponte</dt><dd>O trabalho invisível</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-111">
+    <header>
+      <span class="id">112</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 9</span>
+    </header>
+    <h3>O trabalho invisível</h3>
+    <p class="sub">Antes de sair para esta aula, alguém preparou a comida, lavou a louça ou ficou com uma criança. Quem reservou tempo para isso?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam que listem tudo o que precisou acontecer em casa para alguém estar nesta aula.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam que listem tudo o que precisou acontecer em casa para alguém estar nesta aula.</dd>
+      <dt>Ponte</dt><dd>Quem cuida da casa?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-112">
+    <header>
+      <span class="id">113</span>
+      <span class="responsavel">Integrante 5 · A aula à noite · passo 10</span>
+    </header>
+    <h3>Quem cuida da casa?</h3>
+    <p class="sub">Um registro de 2019 mostra diferenças entre famílias. Para medir a média nacional, vamos mudar de fonte e de ano.</p>
+    <dl>
+      <dt>Fala</dt><dd>Mostrem o Jornal Hoje como registro anterior. Em seguida abram outra fonte, a PNAD de 2022. Sem vídeo, usem a lista da turma.</dd>
+      <dt>Notas privadas</dt><dd class="notas">A reportagem de 2019 mostrou que a divisão do trabalho doméstico mudava segundo o arranjo familiar. Voltem à lista da turma antes dos dados de 2022.</dd>
+      <dt>Ponte</dt><dd>21,3 horas</dd>
+    </dl>
+    <aside class="sem-video"><strong>Sem vídeo (Quem cuida da casa?):</strong> A reportagem de 2019 mostrou como a divisão das tarefas domésticas variava de uma família para outra. <em>O original do Globoplay não pode ser incorporado; esta síntese local não é reprodução.</em></aside>
+  </article>
+<article class="tela" id="tela-113">
+    <header>
+      <span class="id">114</span>
+      <span class="responsavel">Integrante 5 · Horas disponíveis · passo 1</span>
+    </header>
+    <h3>21,3 horas</h3>
+    <p class="sub">Tempo médio semanal das mulheres em afazeres domésticos e cuidados de pessoas no Brasil, em 2022.</p>
+    <dl>
+      <dt>Fala</dt><dd>Brasil, 2022. Média semanal de afazeres domésticos e cuidados de pessoas, segundo o IBGE.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Brasil, 2022. Média semanal de afazeres domésticos e cuidados de pessoas, segundo o IBGE.</dd>
+      <dt>Ponte</dt><dd>11,7 horas</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-114">
+    <header>
+      <span class="id">115</span>
+      <span class="responsavel">Integrante 5 · Horas disponíveis · passo 2</span>
+    </header>
+    <h3>11,7 horas</h3>
+    <p class="sub">Na mesma pesquisa, os homens dedicaram em média 11,7 horas semanais a essas atividades. As médias não descrevem cada casal.</p>
+    <dl>
+      <dt>Fala</dt><dd>Mantenham a mesma escala e as duas médias. Não generalizem o resultado para cada casal.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Mantenham a mesma escala e as duas médias. Não generalizem o resultado para cada casal.</dd>
+      <dt>Ponte</dt><dd>9,6 horas</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-115">
+    <header>
+      <span class="id">116</span>
+      <span class="responsavel">Integrante 5 · Horas disponíveis · passo 3</span>
+    </header>
+    <h3>9,6 horas</h3>
+    <p class="sub">A diferença entre as médias equivale a 9 horas e 36 minutos por semana. São 576 minutos.</p>
+    <dl>
+      <dt>Fala</dt><dd>Subtraiam as médias. São nove horas e 36 minutos, não nove horas e seis minutos.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Subtraiam as médias. São nove horas e 36 minutos, não nove horas e seis minutos.</dd>
+      <dt>Ponte</dt><dd>O que você faria com essas horas?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-116">
+    <header>
+      <span class="id">117</span>
+      <span class="responsavel">Integrante 5 · Horas disponíveis · passo 4</span>
+    </header>
+    <h3>O que você faria com essas horas?</h3>
+    <p class="sub">Imagine recuperar 9h36 na sua semana. Que atividade caberia na agenda pela primeira vez?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam uma possibilidade à turma. O exercício ilustra custo de oportunidade.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam uma possibilidade à turma. O exercício ilustra custo de oportunidade.</dd>
+      <dt>Ponte</dt><dd>Estudar, trabalhar, descansar, participar</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-117">
+    <header>
+      <span class="id">118</span>
+      <span class="responsavel">Integrante 5 · Horas disponíveis · passo 5</span>
+    </header>
+    <h3>Estudar, trabalhar, descansar, participar</h3>
+    <p class="sub">Uma hora livre pode virar leitura, renda ou sono. O valor desse tempo depende também de quem escolhe o que fazer com ele.</p>
+    <dl>
+      <dt>Fala</dt><dd>O tempo liberado pode ter diferentes destinos. Não presumam que toda hora se converteria em salário.</dd>
+      <dt>Notas privadas</dt><dd class="notas">O tempo liberado pode ter diferentes destinos. Não presumam que toda hora se converteria em salário.</dd>
+      <dt>Ponte</dt><dd>O tempo também é poder</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-118">
+    <header>
+      <span class="id">119</span>
+      <span class="responsavel">Integrante 5 · Horas disponíveis · passo 6</span>
+    </header>
+    <h3>O tempo também é poder</h3>
+    <p class="sub">Uma reunião pode ser aberta a todos e ainda assim ficar fora do alcance de quem nunca tem a noite livre.</p>
+    <dl>
+      <dt>Fala</dt><dd>Conectem disponibilidade de tempo à possibilidade de participar de reuniões e decisões.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Conectem disponibilidade de tempo à possibilidade de participar de reuniões e decisões.</dd>
+      <dt>Ponte</dt><dd>Hirata e Kergoat</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-119">
+    <header>
+      <span class="id">120</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 1</span>
+    </header>
+    <h3>Hirata e Kergoat</h3>
+    <p class="sub">Em 2007, as pesquisadoras propuseram dois princípios para pensar a divisão sexual do trabalho: separação e hierarquia.</p>
+    <dl>
+      <dt>Fala</dt><dd>Apresentem o artigo científico complementar e a pergunta sobre a organização social do trabalho.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Apresentem o artigo científico complementar e a pergunta sobre a organização social do trabalho.</dd>
+      <dt>Ponte</dt><dd>Divisão sexual do trabalho</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-120">
+    <header>
+      <span class="id">121</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 2</span>
+    </header>
+    <h3>Divisão sexual do trabalho</h3>
+    <p class="sub">A organização do trabalho distribui tarefas entre mulheres e homens e atribui valores diferentes ao que cada grupo faz.</p>
+    <dl>
+      <dt>Fala</dt><dd>O texto permite investigar a distribuição de tarefas e o valor atribuído a elas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">O texto permite investigar a distribuição de tarefas e o valor atribuído a elas.</dd>
+      <dt>Ponte</dt><dd>Separação</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-121">
+    <header>
+      <span class="id">122</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 3</span>
+    </header>
+    <h3>Separação</h3>
+    <p class="sub">Na reunião, as mulheres organizam a sala e os homens negociam o acordo. Como se definiu quem faria cada tarefa?</p>
+    <dl>
+      <dt>Fala</dt><dd>Exemplifiquem com um ambiente no qual mulheres organizam a reunião e homens conduzem a negociação.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Exemplifiquem com um ambiente no qual mulheres organizam a reunião e homens conduzem a negociação.</dd>
+      <dt>Ponte</dt><dd>Hierarquia</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-122">
+    <header>
+      <span class="id">123</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 4</span>
+    </header>
+    <h3>Hierarquia</h3>
+    <p class="sub">A reunião deu certo. Quem aparece na foto do acordo? Qual das tarefas vai contar para a próxima promoção?</p>
+    <dl>
+      <dt>Fala</dt><dd>No mesmo exemplo, quem recebe reconhecimento e oportunidade de promoção?</dd>
+      <dt>Notas privadas</dt><dd class="notas">No mesmo exemplo, quem recebe reconhecimento e oportunidade de promoção?</dd>
+      <dt>Ponte</dt><dd>Trabalho produtivo</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-123">
+    <header>
+      <span class="id">124</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 5</span>
+    </header>
+    <h3>Trabalho produtivo</h3>
+    <p class="sub">A produção de bens e serviços para o mercado depende de pessoas que chegam ao trabalho alimentadas, vestidas e descansadas.</p>
+    <dl>
+      <dt>Fala</dt><dd>Usem a produção de bens e serviços para o mercado como exemplo. Perguntem o que permite ao trabalhador chegar ao emprego.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Usem a produção de bens e serviços para o mercado como exemplo. Perguntem o que permite ao trabalhador chegar ao emprego.</dd>
+      <dt>Ponte</dt><dd>Trabalho reprodutivo</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-124">
+    <header>
+      <span class="id">125</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 6</span>
+    </header>
+    <h3>Trabalho reprodutivo</h3>
+    <p class="sub">Preparar refeições, limpar e cuidar de pessoas sustentam a vida cotidiana. Esse trabalho também pode ser remunerado.</p>
+    <dl>
+      <dt>Fala</dt><dd>Expliquem a manutenção cotidiana da vida, incluindo alimentação e cuidado. Essas atividades também podem ser remuneradas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Expliquem a manutenção cotidiana da vida, incluindo alimentação e cuidado. Essas atividades também podem ser remuneradas.</dd>
+      <dt>Ponte</dt><dd>Delegação</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-125">
+    <header>
+      <span class="id">126</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 7</span>
+    </header>
+    <h3>Delegação</h3>
+    <p class="sub">Uma família contrata outra pessoa para cuidar da casa. A tarefa mudou de mãos. A divisão entre os moradores também mudou?</p>
+    <dl>
+      <dt>Fala</dt><dd>Uma família contrata outra pessoa para cuidar da casa. A tarefa mudou de mãos. Como mudou a divisão entre os moradores?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Uma família contrata outra pessoa para cuidar da casa. A tarefa mudou de mãos. Como mudou a divisão entre os moradores?</dd>
+      <dt>Ponte</dt><dd>Quem cuida de quem cuida?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-126">
+    <header>
+      <span class="id">127</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 8</span>
+    </header>
+    <h3>Quem cuida de quem cuida?</h3>
+    <p class="sub">Quando a trabalhadora doméstica sai para o emprego, quem assume o cuidado na casa dela?</p>
+    <dl>
+      <dt>Fala</dt><dd>Perguntem como a trabalhadora contratada organiza o cuidado em sua própria casa.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Perguntem como a trabalhadora contratada organiza o cuidado em sua própria casa.</dd>
+      <dt>Ponte</dt><dd>Gênero, raça e classe</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-127">
+    <header>
+      <span class="id">128</span>
+      <span class="responsavel">Integrante 5 · Quem cuida · passo 9</span>
+    </header>
+    <h3>Gênero, raça e classe</h3>
+    <p class="sub">Quem pode pagar pelo cuidado e quem encontra trabalho nesse setor? As médias de horas, sozinhas, não respondem.</p>
+    <dl>
+      <dt>Fala</dt><dd>Perguntem quem pode contratar e quem encontra trabalho nesse setor. As médias anteriores não respondem sozinhas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Perguntem quem pode contratar e quem encontra trabalho nesse setor. As médias anteriores não respondem sozinhas.</dd>
+      <dt>Ponte</dt><dd>Tradwives</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-128">
+    <header>
+      <span class="id">129</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 1</span>
+    </header>
+    <h3>Tradwives</h3>
+    <p class="sub">Nas redes, algumas criadoras apresentam a vida de esposa tradicional como um projeto de realização pessoal.</p>
+    <dl>
+      <dt>Fala</dt><dd>Contextualizem criadoras que apresentam o papel de esposa tradicional como projeto de vida. Evitem tratar o conteúdo como retrato de todas as famílias.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Contextualizem criadoras que apresentam o papel de esposa tradicional como projeto de vida. Evitem tratar o conteúdo como retrato de todas as famílias.</dd>
+      <dt>Ponte</dt><dd>O que fica fora do enquadramento?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-129">
+    <header>
+      <span class="id">130</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 2</span>
+    </header>
+    <h3>O que fica fora do enquadramento?</h3>
+    <p class="sub">Vemos o preparo de uma refeição. Quem filmou e editou o vídeo? Houve pagamento pela publicação ou ajuda em casa?</p>
+    <dl>
+      <dt>Fala</dt><dd>Uma cena de cozinha pode ocultar edição, renda publicitária e ajuda contratada. Tratem como perguntas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Uma cena de cozinha pode ocultar edição, renda publicitária e ajuda contratada. Tratem como perguntas.</dd>
+      <dt>Ponte</dt><dd>Uma rotina escolhida</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-130">
+    <header>
+      <span class="id">131</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 3</span>
+    </header>
+    <h3>Uma rotina escolhida</h3>
+    <p class="sub">Lu Monteiro fala em orgulho de ser dona de casa. Que trabalho ganha visibilidade quando a rotina vira vídeo?</p>
+    <dl>
+      <dt>Fala</dt><dd>Lu chama a atenção para o orgulho de cuidar da casa. Quando a gente reconhece o valor desse trabalho, o que ainda falta saber sobre a liberdade de quem o faz?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Mostrem o Short de Lu Monteiro. Que valor a criadora atribui ao trabalho doméstico? Não a classifiquem como tradwife. Para o debate, imaginem alguém que escolhe cuidar da casa, tem renda própria e pode voltar a estudar.</dd>
+      <dt>Ponte</dt><dd>A mesma rotina, outras condições</dd>
+    </dl>
+    <aside class="sem-video"><strong>Se o vídeo não reproduzir (Tenha orgulho de ser dona de casa!):</strong> Lu Monteiro convida quem cuida da casa a sentir orgulho desse trabalho. O que muda quando alguém reconhece o valor de uma tarefa cotidiana? <em>Lu Monteiro · português · legendas a conferir · depende de internet; o player oficial do YouTube é a única via testada.</em></aside>
+  </article>
+<article class="tela" id="tela-131">
+    <header>
+      <span class="id">132</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 4</span>
+    </header>
+    <h3>A mesma rotina, outras condições</h3>
+    <p class="sub">Jailine Nunes pergunta sobre depender financeiramente do marido. Que decisões exigem acesso ao dinheiro da família?</p>
+    <dl>
+      <dt>Fala</dt><dd>Jailine muda a pergunta: e o dinheiro? Duas pessoas podem ter uma rotina parecida, mas só uma delas conseguir pagar um curso ou voltar a trabalhar. O que faz essa diferença?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Mostrem o Short de Jailine Nunes. Ela propõe uma pergunta ao público. Retomem a hipótese anterior: e se a pessoa não pudesse usar o dinheiro nem voltar ao emprego? Não atribuam essa condição a nenhuma das criadoras.</dd>
+      <dt>Ponte</dt><dd>Escolha ou condicionamento?</dd>
+    </dl>
+    <aside class="sem-video"><strong>Se o vídeo não reproduzir (O que você acha sobre a mulher que depende financeiramente do marido?):</strong> Jailine Nunes pergunta o que o público pensa sobre a dependência financeira no casamento. Quem pode decidir como gastar o dinheiro da casa? <em>Jailine Nunes · português · legendas a conferir · depende de internet; o player oficial do YouTube é a única via testada.</em></aside>
+  </article>
+<article class="tela" id="tela-132">
+    <header>
+      <span class="id">133</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 5</span>
+    </header>
+    <h3>Escolha ou condicionamento?</h3>
+    <p class="sub">O que precisaríamos saber para avaliar se alguém pode voltar a estudar, procurar emprego ou mudar a divisão das tarefas?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam uma diferença relevante entre os casos. Evitem presumir liberdade ou opressão pela imagem.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Distingam o que cada criadora publicou das hipóteses levantadas pela turma. Perguntem quais condições permitiriam a alguém rever uma escolha sem perder a própria segurança.</dd>
+      <dt>Ponte</dt><dd>Autonomia financeira</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-133">
+    <header>
+      <span class="id">134</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 6</span>
+    </header>
+    <h3>Autonomia financeira</h3>
+    <p class="sub">Quem tem acesso ao dinheiro da casa? Quem participa das decisões sobre gastos e pode fazer planos próprios?</p>
+    <dl>
+      <dt>Fala</dt><dd>Quem controla os recursos e participa das decisões de gasto?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Quem controla os recursos e participa das decisões de gasto?</dd>
+      <dt>Ponte</dt><dd>É possível mudar de ideia?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-134">
+    <header>
+      <span class="id">135</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 7</span>
+    </header>
+    <h3>É possível mudar de ideia?</h3>
+    <p class="sub">Retomar uma carreira ou encerrar uma relação pode exigir renda, moradia, tempo e uma rede de apoio.</p>
+    <dl>
+      <dt>Fala</dt><dd>Considerem o custo de retomar a carreira ou encerrar uma relação.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Considerem o custo de retomar a carreira ou encerrar uma relação.</dd>
+      <dt>Ponte</dt><dd>Existem alternativas reais?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-135">
+    <header>
+      <span class="id">136</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 8</span>
+    </header>
+    <h3>Existem alternativas reais?</h3>
+    <p class="sub">Uma opção que só existe no papel pode ser inviável no dia a dia. Que condição tornaria possível outro caminho?</p>
+    <dl>
+      <dt>Fala</dt><dd>Uma escolha exige opções viáveis. Qual apoio tornaria outra opção possível?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Uma escolha exige opções viáveis. Qual apoio tornaria outra opção possível?</dd>
+      <dt>Ponte</dt><dd>Uma escolha tradicional pode ser livre?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-136">
+    <header>
+      <span class="id">137</span>
+      <span class="responsavel">Integrante 5 · Dentro do enquadramento · passo 9</span>
+    </header>
+    <h3>Uma escolha tradicional pode ser livre?</h3>
+    <p class="sub">A resposta depende de quem decide, dos recursos disponíveis e da possibilidade de rever a escolha.</p>
+    <dl>
+      <dt>Fala</dt><dd>Construam uma resposta condicionada a recursos, alternativas e possibilidade de revisão.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Construam uma resposta condicionada a recursos, alternativas e possibilidade de revisão.</dd>
+      <dt>Ponte</dt><dd>E os homens?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-137">
+    <header>
+      <span class="id">138</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 1</span>
+    </header>
+    <h3>E os homens?</h3>
+    <p class="sub">Voltemos aos brinquedos da infância. O que um menino aprende sobre si quando escuta que certas brincadeiras são proibidas?</p>
+    <dl>
+      <dt>Fala</dt><dd>Retomem o menino da abertura. Que comportamento foi premiado ou corrigido?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Retomem o menino da abertura. Que comportamento foi premiado ou corrigido?</dd>
+      <dt>Ponte</dt><dd>“Homem não chora.”</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-138">
+    <header>
+      <span class="id">139</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 2</span>
+    </header>
+    <h3>“Homem não chora.”</h3>
+    <p class="sub">Se mostrar tristeza vira sinal de fraqueza, como fica a possibilidade de pedir ajuda?</p>
+    <dl>
+      <dt>Fala</dt><dd>Que custo pode haver em esconder sofrimento? Usem a frase como exemplo de pressão social.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Que custo pode haver em esconder sofrimento? Usem a frase como exemplo de pressão social.</dd>
+      <dt>Ponte</dt><dd>“Homem tem que sustentar a casa.”</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-139">
+    <header>
+      <span class="id">140</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 3</span>
+    </header>
+    <h3>“Homem tem que sustentar a casa.”</h3>
+    <p class="sub">Quando prover a renda se torna obrigação exclusiva, que espaço sobra para o cuidado e a convivência?</p>
+    <dl>
+      <dt>Fala</dt><dd>Como a obrigação de prover interfere na possibilidade de assumir cuidados?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Como a obrigação de prover interfere na possibilidade de assumir cuidados?</dd>
+      <dt>Ponte</dt><dd>“Isso não é coisa de homem.”</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-140">
+    <header>
+      <span class="id">141</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 4</span>
+    </header>
+    <h3>“Isso não é coisa de homem.”</h3>
+    <p class="sub">Um menino quer brincar de cuidar de uma boneca. O que ele aprende quando alguém tira o brinquedo da sua mão?</p>
+    <dl>
+      <dt>Fala</dt><dd>Imaginem um menino que quer brincar de cuidar. Quem estabelece a fronteira?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Imaginem um menino que quer brincar de cuidar. Quem estabelece a fronteira?</dd>
+      <dt>Ponte</dt><dd>Quem estabelece esses limites?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-141">
+    <header>
+      <span class="id">142</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 5</span>
+    </header>
+    <h3>Quem estabelece esses limites?</h3>
+    <p class="sub">Uma piada entre colegas, uma bronca em casa e um anúncio podem ensinar a mesma regra por caminhos diferentes.</p>
+    <dl>
+      <dt>Fala</dt><dd>Retomem os agentes de socialização. Reconhecer diferentes pressões não exige afirmar que os efeitos são simétricos.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Retomem os agentes de socialização. Reconhecer diferentes pressões não exige afirmar que os efeitos são simétricos.</dd>
+      <dt>Ponte</dt><dd>O que podemos desaprender?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-142">
+    <header>
+      <span class="id">143</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 6</span>
+    </header>
+    <h3>O que podemos desaprender?</h3>
+    <p class="sub">Que expectativa você deixaria de impor a uma criança para que ela pudesse descobrir do que gosta?</p>
+    <dl>
+      <dt>Fala</dt><dd>Peçam uma expectativa que a turma deixaria de impor a uma criança.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Peçam uma expectativa que a turma deixaria de impor a uma criança.</dd>
+      <dt>Ponte</dt><dd>Desconstruir o quê?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-143">
+    <header>
+      <span class="id">144</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 7</span>
+    </header>
+    <h3>Desconstruir o quê?</h3>
+    <p class="sub">Costa e colegas propõem questionar as relações que mantêm a subordinação. Por onde começar no cotidiano?</p>
+    <dl>
+      <dt>Fala</dt><dd>Voltem ao título do artigo obrigatório. Identifiquem práticas que sustentam a subordinação.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Voltem ao título do artigo obrigatório. Identifiquem práticas que sustentam a subordinação.</dd>
+      <dt>Ponte</dt><dd>Questionar o que parece natural</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-144">
+    <header>
+      <span class="id">145</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 8</span>
+    </header>
+    <h3>Questionar o que parece natural</h3>
+    <p class="sub">Se uma menina aprendeu a cuidar pela prática, o que aconteceria se um menino recebesse a mesma oportunidade?</p>
+    <dl>
+      <dt>Fala</dt><dd>Recuperem a menina que ganhou prática de cuidado. Como oferecer a mesma experiência ao menino?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Recuperem a menina que ganhou prática de cuidado. Como oferecer a mesma experiência ao menino?</dd>
+      <dt>Ponte</dt><dd>Deixar de impor papéis</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-145">
+    <header>
+      <span class="id">146</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 9</span>
+    </header>
+    <h3>Deixar de impor papéis</h3>
+    <p class="sub">Valorizar o cuidado implica ensinar mais pessoas a cuidar, em vez de escolher de antemão quem terá essa obrigação.</p>
+    <dl>
+      <dt>Fala</dt><dd>Distingam valorizar o cuidado de atribuí-lo obrigatoriamente a um gênero.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Distingam valorizar o cuidado de atribuí-lo obrigatoriamente a um gênero.</dd>
+      <dt>Ponte</dt><dd>Rever as hierarquias</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-146">
+    <header>
+      <span class="id">147</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 10</span>
+    </header>
+    <h3>Rever as hierarquias</h3>
+    <p class="sub">Quem tem a palavra final sobre o dinheiro da família, os horários da casa e o futuro de cada pessoa?</p>
+    <dl>
+      <dt>Fala</dt><dd>Quem tem voz sobre o orçamento, o tempo e as decisões da família?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Quem tem voz sobre o orçamento, o tempo e as decisões da família?</dd>
+      <dt>Ponte</dt><dd>Ampliar a autonomia</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-147">
+    <header>
+      <span class="id">148</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 11</span>
+    </header>
+    <h3>Ampliar a autonomia</h3>
+    <p class="sub">Em casa, dividir tarefas. Na cidade, ampliar o acesso a creches. Cada medida pode abrir uma nova possibilidade de escolha.</p>
+    <dl>
+      <dt>Fala</dt><dd>Citem uma ação doméstica e uma institucional, como dividir tarefas e ampliar acesso a creches.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Citem uma ação doméstica e uma institucional, como dividir tarefas e ampliar acesso a creches.</dd>
+      <dt>Ponte</dt><dd>Liberdade, dignidade e responsabilidade</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-148">
+    <header>
+      <span class="id">149</span>
+      <span class="responsavel">Integrante 5 · Frases herdadas · passo 12</span>
+    </header>
+    <h3>Liberdade, dignidade e responsabilidade</h3>
+    <p class="sub">A diferença vira desigualdade quando as regras distribuem valor, recursos e autoridade de modo desigual.</p>
+    <dl>
+      <dt>Fala</dt><dd>Respondam à questão inicial. A diferença vira desigualdade quando regras distribuem valor, recursos e autoridade de modo desigual.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Respondam à questão inicial. A diferença vira desigualdade quando regras distribuem valor, recursos e autoridade de modo desigual.</dd>
+      <dt>Ponte</dt><dd>A mesma festa</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-149">
+    <header>
+      <span class="id">150</span>
+      <span class="responsavel">Integrante 5 · Retorno · passo 1</span>
+    </header>
+    <h3>A mesma festa</h3>
+    <p class="sub">Voltamos ao instante em que uma cor parecia dizer tudo sobre uma criança.</p>
+    <dl>
+      <dt>Fala</dt><dd>Repitam exatamente a composição inicial. Deixem a turma reconhecer a imagem antes de falar.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Repitam exatamente a composição inicial. Deixem a turma reconhecer a imagem antes de falar.</dd>
+      <dt>Ponte</dt><dd>Antes mesmo de uma criança nascer…</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-150">
+    <header>
+      <span class="id">151</span>
+      <span class="responsavel">Integrante 5 · Retorno · passo 2</span>
+    </header>
+    <h3>Antes mesmo de uma criança nascer…</h3>
+    <p class="sub">Da cor do quarto à cadeira no Parlamento, quem teve o direito de escolher o caminho?</p>
+    <dl>
+      <dt>Fala</dt><dd>Lembrem a trajetória da fita à urna e da escola à casa. O que agora vemos na primeira cena?</dd>
+      <dt>Notas privadas</dt><dd class="notas">Lembrem a trajetória da fita à urna e da escola à casa. O que agora vemos na primeira cena?</dd>
+      <dt>Ponte</dt><dd>Quantas escolhas já fizemos por ela?</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-151">
+    <header>
+      <span class="id">152</span>
+      <span class="responsavel">Integrante 5 · Retorno · passo 3</span>
+    </header>
+    <h3>Quantas escolhas já fizemos por ela?</h3>
+    
+    <dl>
+      <dt>Fala</dt><dd>Deixem a pergunta respirar. Encerrem a fala sem ler a bibliografia.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Deixem a pergunta respirar. Encerrem a fala sem ler a bibliografia.</dd>
+      <dt>Ponte</dt><dd>Referências e créditos</dd>
+    </dl>
+    
+  </article>
+<article class="tela" id="tela-152">
+    <header>
+      <span class="id">153</span>
+      <span class="responsavel">Integrante 5 · Retorno · passo 4</span>
+    </header>
+    <h3>Referências e créditos</h3>
+    <p class="sub">Obras, dados, reportagens e imagens que sustentam esta apresentação.</p>
+    <dl>
+      <dt>Fala</dt><dd>Disponibilizem a bibliografia e os links por tema. Deixem a lista acessível para perguntas.</dd>
+      <dt>Notas privadas</dt><dd class="notas">Disponibilizem a bibliografia e os links por tema. Deixem a lista acessível para perguntas.</dd>
+      <dt>Ponte</dt><dd>Perguntas da turma</dd>
+    </dl>
+    
+  </article>
+    </section>
+    <footer class="rodape">
+      <p>Créditos, bibliografia completa e notas de conferência: abra a tela 153 na projeção e pressione Enter. Divergência registrada: o artigo de Costa et al. (2012, p. 222) imprime <strong>Silvera</strong>; o roteiro da disciplina e outra publicação da autora usam <strong>Silveira</strong>.</p>
+      <p>153 telas; 5 integrantes; 9 mídias (4 sínteses de reportagens do Globoplay, 4 vídeos do YouTube, incluindo 2 Shorts, e 1 imagem de arquivo).</p>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('imprimir')?.addEventListener('click', () => window.print())
+  </script>
+</body>
+</html>
