@@ -60,3 +60,25 @@ new MutationObserver(atualizar).observe(palco,{attributes:true,attributeFilter:[
 // Um gesto contínuo de rolagem equivale a uma tela; não interfere em players ou diálogos.
 let acumulado=0,ultimo=0,consumido=false;
 window.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey||document.querySelector('dialog[open]')||e.target.closest?.('.midia,video,iframe,input,select,textarea')||Math.abs(e.deltaX)>Math.abs(e.deltaY)||!e.deltaY)return;const c=palco.querySelector('#conteudo');if(c&&matchMedia('(max-width: 820px) and (max-aspect-ratio: 5/4)').matches&&c.scrollHeight>c.clientHeight+2&&e.target.closest?.('#conteudo'))return;e.preventDefault();const agora=performance.now();if(agora-ultimo>240){acumulado=0;consumido=false;}ultimo=agora;if(consumido)return;acumulado+=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?innerHeight:1);if(Math.abs(acumulado)<65)return;consumido=true;document.body.dispatchEvent(new KeyboardEvent('keydown',{key:acumulado>0?'ArrowRight':'ArrowLeft',bubbles:true,cancelable:true}));},{passive:false});
+
+
+// Navegação por toque: utiliza os mesmos comandos do teclado e do motor de slides.
+const navegacaoMobile=document.createElement('nav');
+navegacaoMobile.className='navegacao-mobile';
+navegacaoMobile.setAttribute('aria-label','Navegação entre slides');
+navegacaoMobile.innerHTML='<button type="button" data-comando="ArrowLeft" aria-label="Slide anterior"><span aria-hidden="true">‹</span> Anterior</button><button type="button" data-comando="m" aria-label="Abrir mapa de slides">Mapa</button><button type="button" data-comando="ArrowRight" aria-label="Próximo slide">Próximo <span aria-hidden="true">›</span></button>';
+rodape.prepend(navegacaoMobile);
+const anteriorMobile=navegacaoMobile.querySelector('[data-comando="ArrowLeft"]');
+const proximoMobile=navegacaoMobile.querySelector('[data-comando="ArrowRight"]');
+function atualizarNavegacaoMobile(){
+ const id=Number(palco.dataset.id);
+ anteriorMobile.disabled=!id||id===1;
+ proximoMobile.disabled=!id||id===152;
+}
+navegacaoMobile.addEventListener('click',e=>{
+ const botao=e.target.closest('button[data-comando]');
+ if(!botao||botao.disabled)return;
+ document.body.dispatchEvent(new KeyboardEvent('keydown',{key:botao.dataset.comando,bubbles:true,cancelable:true}));
+});
+new MutationObserver(atualizarNavegacaoMobile).observe(palco,{attributes:true,attributeFilter:['data-id']});
+atualizarNavegacaoMobile();
